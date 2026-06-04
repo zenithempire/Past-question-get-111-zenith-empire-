@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GET 111 — Zenith Empire Past Questions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:#0A0A0F;color:#E8E8F0;font-family:'Georgia','Times New Roman',serif;min-height:100vh;overflow-x:hidden;}
+  ::-webkit-scrollbar{width:6px;}::-webkit-scrollbar-track{background:#0A0A0F;}::-webkit-scrollbar-thumb{background:#2A2A3E;border-radius:3px;}
+  @keyframes shimmer{0%,100%{opacity:1}50%{opacity:0.7}}
+  @keyframes floatUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes bigBounce{0%{transform:scale(0.5);opacity:0}60%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+  @keyframes correct{0%{transform:scale(1)}50%{transform:scale(1.02)}100%{transform:scale(1)}}
+  .container{max-width:820px;margin:0 auto;padding:0 16px 80px;}
+  .mod-card{transition:all 0.25s ease;cursor:pointer;background:#1A1A26;border-radius:16px;padding:18px 20px;position:relative;overflow:hidden;}
+  .mod-card:hover{transform:translateY(-4px) scale(1.02);}
+  .start-btn{transition:all 0.2s ease;cursor:pointer;}
+  .start-btn:hover{transform:scale(1.03);filter:brightness(1.1);}
+  .action-btn{cursor:pointer;transition:all 0.2s;}
+  .action-btn:hover{transform:scale(1.02);filter:brightness(1.1);}
+  .opt-btn{transition:all 0.18s;cursor:pointer;background:#1A1A26;border-radius:14px;padding:14px 18px;text-align:left;font-family:'Crimson Text',serif;font-size:15px;line-height:1.5;width:100%;display:flex;align-items:flex-start;gap:10px;}
+  .opt-btn:not([disabled]):hover{transform:translateX(4px);filter:brightness(1.1);}
+  .back-btn{cursor:pointer;transition:all 0.15s;}
+  .back-btn:hover{opacity:0.75;}
+  .tab-btn{transition:all 0.2s;cursor:pointer;border-radius:10px;padding:8px 16px;font-family:'Cinzel',serif;font-size:11px;letter-spacing:1px;white-space:nowrap;}
+  .next-btn{cursor:pointer;transition:all 0.2s;width:100%;border:none;border-radius:14px;padding:15px;font-family:'Cinzel',serif;font-size:13px;font-weight:700;letter-spacing:2px;}
+  .next-btn:hover{filter:brightness(1.1);transform:scale(1.02);}
+  .screen{display:none;}
+  .screen.active{display:block;animation:floatUp 0.4s ease both;}
+  .modules-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;}
+  .top-bar{display:flex;align-items:center;justify-content:space-between;padding:18px 0 14px;}
+  .progress-bar-wrap{height:4px;background:#2A2A3E;border-radius:4px;margin-bottom:20px;overflow:hidden;}
+  .progress-bar-fill{height:100%;border-radius:4px;transition:width 0.4s ease;}
+  .options-wrap{display:flex;flex-direction:column;gap:10px;margin-bottom:20px;}
+  .feedback-box{border-radius:14px;padding:16px 18px;margin-bottom:20px;animation:floatUp 0.35s ease both;}
+  .results-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:30px;}
+  .results-actions{display:flex;flex-direction:column;gap:12px;}
+  .review-item{border-radius:16px;padding:20px;margin-bottom:14px;position:relative;overflow:hidden;}
+  .review-actions{display:flex;gap:10px;margin-top:10px;}
+  .tags-wrap{display:flex;flex-wrap:wrap;gap:10px;}
+  .module-tabs{display:flex;gap:8px;margin-bottom:16px;overflow-x:auto;padding-bottom:4px;}
+  .tab-content{animation:floatUp 0.4s ease both;}
+  .mistakes-item,.tricks-item{border-radius:12px;padding:14px 16px;margin-bottom:10px;display:flex;gap:12px;}
+  .mnemonic-card{border-radius:16px;padding:24px 20px;}
+</style>
+</head>
+<body>
+
+<!-- HOME SCREEN -->
+<div id="screen-home" class="screen active">
+  <div class="container">
+    <div style="text-align:center;padding:40px 0 20px;animation:floatUp 0.7s ease forwards;">
+      <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:8px;">
+        <div style="width:2px;height:40px;background:linear-gradient(to bottom,transparent,#FFD700,transparent);"></div>
+        <div>
+          <div style="font-family:'Cinzel',serif;font-size:11px;letter-spacing:6px;color:#FFD700;text-transform:uppercase;">✦ STUDY GUIDES ✦</div>
+          <div style="font-family:'Cinzel',serif;font-size:28px;font-weight:900;color:#FFD700;letter-spacing:2px;line-height:1.1;animation:shimmer 3s infinite;">ZENITH EMPIRE</div>
+        </div>
+        <div style="width:2px;height:40px;background:linear-gradient(to bottom,transparent,#FFD700,transparent);"></div>
+      </div>
+      <div style="font-family:'Cinzel',serif;font-size:11px;color:#8888AA;letter-spacing:3px;">FUAHSE · Enugu</div>
+    </div>
+
+    <div style="background:linear-gradient(135deg,#1A1A26 0%,#0F0F1A 100%);border:1px solid rgba(255,215,0,0.4);border-radius:20px;padding:32px 28px;margin-bottom:32px;position:relative;overflow:hidden;animation:floatUp 0.8s 0.1s ease both;">
+      <div style="position:absolute;top:-40px;right:-40px;width:200px;height:200px;background:radial-gradient(circle,rgba(255,215,0,0.1) 0%,transparent 70%);pointer-events:none;"></div>
+      <div style="font-family:'Cinzel',serif;font-size:13px;color:#FFD700;letter-spacing:3px;margin-bottom:6px;text-transform:uppercase;">Past Questions · Interactive Study App</div>
+      <div style="font-family:'Cinzel',serif;font-size:22px;font-weight:700;color:#E8E8F0;line-height:1.3;margin-bottom:8px;">GET 111 — Engineering<br>Workshop Practice</div>
+      <div style="color:#8888AA;font-size:13px;font-family:'Crimson Text',serif;margin-bottom:20px;">100 Level · First Semester · 2025/2026</div>
+      <div class="tags-wrap">
+        <div style="background:rgba(255,215,0,0.15);border:1px solid rgba(255,215,0,0.3);border-radius:20px;padding:5px 14px;font-size:12px;color:#FFD700;font-family:'Cinzel',serif;letter-spacing:1px;">📚 14 Modules</div>
+        <div style="background:rgba(255,215,0,0.15);border:1px solid rgba(255,215,0,0.3);border-radius:20px;padding:5px 14px;font-size:12px;color:#FFD700;font-family:'Cinzel',serif;letter-spacing:1px;">❓ 17 Questions each</div>
+        <div style="background:rgba(255,215,0,0.15);border:1px solid rgba(255,215,0,0.3);border-radius:20px;padding:5px 14px;font-size:12px;color:#FFD700;font-family:'Cinzel',serif;letter-spacing:1px;">⚠️ 5 Student Mistakes</div>
+        <div style="background:rgba(255,215,0,0.15);border:1px solid rgba(255,215,0,0.3);border-radius:20px;padding:5px 14px;font-size:12px;color:#FFD700;font-family:'Cinzel',serif;letter-spacing:1px;">🎯 5 Lecturer Tricks</div>
+        <div style="background:rgba(255,215,0,0.15);border:1px solid rgba(255,215,0,0.3);border-radius:20px;padding:5px 14px;font-size:12px;color:#FFD700;font-family:'Cinzel',serif;letter-spacing:1px;">🧠 Mnemonics Included</div>
+      </div>
+    </div>
+
+    <div style="font-family:'Cinzel',serif;font-size:12px;color:#8888AA;letter-spacing:3px;text-align:center;margin-bottom:20px;text-transform:uppercase;">— Select a Module to Begin —</div>
+    <div class="modules-grid" id="modules-grid"></div>
+
+    <div style="text-align:center;margin-top:40px;padding-top:20px;border-top:1px solid #2A2A3E;color:#8888AA;font-size:11px;font-family:'Cinzel',serif;letter-spacing:2px;">
+      ✦ ZENITH EMPIRE STUDY GUIDES · FUAHSE ENUGU · GET 111 · 2025/2026 ✦
+    </div>
+  </div>
+</div>
+
+<!-- MODULE DETAIL SCREEN -->
+<div id="screen-moduleDetail" class="screen">
+  <div class="container">
+    <div style="padding:20px 0 0;">
+      <button class="back-btn" onclick="showScreen('home')" style="background:none;border:1px solid #2A2A3E;color:#8888AA;border-radius:10px;padding:7px 16px;font-size:12px;font-family:'Cinzel',serif;letter-spacing:1px;">← All Modules</button>
+    </div>
+
+    <div id="mod-header" style="animation:floatUp 0.5s ease both;background:#1A1A26;border-radius:20px;padding:28px 24px;margin:16px 0 20px;position:relative;overflow:hidden;">
+      <div id="mod-header-bar" style="position:absolute;top:0;left:0;right:0;height:4px;border-radius:20px 20px 0 0;"></div>
+      <div id="mod-icon" style="font-size:40px;margin-bottom:10px;"></div>
+      <div id="mod-num" style="font-family:'Cinzel',serif;font-size:11px;letter-spacing:3px;margin-bottom:4px;"></div>
+      <div id="mod-title-detail" style="font-family:'Cinzel',serif;font-size:24px;font-weight:700;color:#E8E8F0;margin-bottom:16px;"></div>
+      <button class="start-btn" id="start-quiz-btn" onclick="startQuiz()" style="border:none;color:#000;border-radius:12px;padding:12px 32px;font-family:'Cinzel',serif;font-size:13px;font-weight:700;letter-spacing:2px;">START QUIZ — 17 QUESTIONS ▶</button>
+    </div>
+
+    <div class="module-tabs" id="detail-tabs"></div>
+    <div id="detail-tab-content"></div>
+  </div>
+</div>
+
+<!-- QUIZ SCREEN -->
+<div id="screen-quiz" class="screen">
+  <div class="container">
+    <div class="top-bar">
+      <button class="back-btn" id="quiz-exit-btn" onclick="showScreen('moduleDetail')" style="background:none;border:1px solid #2A2A3E;color:#8888AA;border-radius:10px;padding:6px 14px;font-size:11px;font-family:'Cinzel',serif;letter-spacing:1px;">← Exit</button>
+      <div id="quiz-mod-label" style="font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;"></div>
+      <div id="quiz-counter" style="font-family:'Cinzel',serif;font-size:13px;color:#E8E8F0;"></div>
+    </div>
+    <div class="progress-bar-wrap">
+      <div id="progress-fill" class="progress-bar-fill" style="width:0%;"></div>
+    </div>
+    <div id="question-card" style="background:#1A1A26;border-radius:20px;padding:28px 24px;margin-bottom:20px;animation:floatUp 0.4s ease both;position:relative;overflow:hidden;">
+      <div id="q-card-bar" style="position:absolute;top:0;left:0;right:0;height:3px;border-radius:20px 20px 0 0;"></div>
+      <div id="q-label" style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;margin-bottom:12px;"></div>
+      <div id="q-text" style="font-family:'Crimson Text',serif;font-size:19px;color:#E8E8F0;line-height:1.6;font-weight:600;"></div>
+    </div>
+    <div class="options-wrap" id="options-wrap"></div>
+    <div id="feedback-wrap"></div>
+    <div id="next-wrap"></div>
+  </div>
+</div>
+
+<!-- RESULTS SCREEN -->
+<div id="screen-results" class="screen">
+  <div class="container">
+    <div id="results-content" style="padding:30px 0 0;text-align:center;animation:floatUp 0.5s ease both;"></div>
+  </div>
+</div>
+
+<!-- REVIEW SCREEN -->
+<div id="screen-review" class="screen">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 0 16px;">
+      <button class="back-btn" onclick="showScreen('results')" style="background:none;border:1px solid #2A2A3E;color:#8888AA;border-radius:10px;padding:7px 14px;font-size:11px;font-family:'Cinzel',serif;letter-spacing:1px;">← Results</button>
+      <div id="review-label" style="font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;">ANSWER REVIEW</div>
+      <div style="width:80px;"></div>
+    </div>
+    <div id="review-content"></div>
+    <div class="review-actions" id="review-actions"></div>
+    <div style="height:30px;"></div>
+  </div>
+</div>
+
+<script>
+const MODULES = [
+  {
+    id:1,title:"Industrial Safety",icon:"🛡️",color:"#FF6B35",accent:"#FF8C5A",
+    questions:[
+      {q:"What is industrial safety?",options:["Measures to reduce accidents, injuries and occupational diseases","A fire drill procedure","The study of machines","Chemical storage rules"],answer:0,explanation:"Industrial safety refers to measures taken to reduce accidents, injuries, and occupational diseases in the workplace."},
+      {q:"Which is NOT an objective of industrial safety?",options:["Prevent accidents and loss of lives","Increase company profits directly","Reduce property/equipment damage","Comply with legal requirements"],answer:1,explanation:"The objectives are safety-focused: preventing accidents, reducing damage, promoting healthy environments, and legal compliance — not directly increasing profits."},
+      {q:"A Safety Code of Conduct is best described as:",options:["An optional workplace suggestion","Rules all employees must follow for a safe environment","A training certificate","A government law book"],answer:1,explanation:"A Safety Code of Conduct is a set of rules and guidelines that all employees MUST follow to maintain a safe working environment."},
+      {q:"Which specific safety code involves switching off equipment before maintenance?",options:["Chemical Safety","Fire Safety","Electrical Safety","Mechanical Safety"],answer:2,explanation:"Electrical Safety code requires switching off electrical equipment before maintenance and avoiding water near circuits."},
+      {q:"Safety consciousness is best described as:",options:["Occasional compliance with rules","Habitual, self-driven behaviour toward accident prevention","Following rules only when supervised","Reading safety manuals"],answer:1,explanation:"Safety consciousness involves habitual, self-driven behaviour — not just occasional compliance."},
+      {q:"Which factor promotes safety consciousness?",options:["Peer pressure","Management commitment","Production deadlines","Overtime work"],answer:1,explanation:"Management commitment is one of the key factors promoting safety consciousness — management must commit to safety in the workplace."},
+      {q:"What is a safety culture?",options:["A workshop manual","A safety drill exercise","When safety becomes an integral part of workplace operations","A government regulation"],answer:2,explanation:"A safety culture develops when a workplace has high safety consciousness and safety becomes integral to all operations."},
+      {q:"The 'no-horse pledge' in safety codes means:",options:["No horseback riding in workshops","Avoid actions endangering yourself and others by playing around equipment","Never work alone","Always wear horse-riding gear"],answer:1,explanation:"The no-horse pledge means avoiding actions that may endanger yourself and others by playing around sensitive/hospital equipment."},
+      {q:"Which is a general principle of Safety Code of Conduct?",options:["Always work faster than required","Skip safety procedures to save time","Keep work area clean and avoid clutter","Use personal tools instead of workshop tools"],answer:2,explanation:"Keeping the work area clean and avoiding clutter, spills, and obstacles is a general principle of Safety Code of Conduct."},
+      {q:"Industrial safety is described as a shared responsibility of:",options:["Government and police","Management and workers","Customers and suppliers","Engineers only"],answer:1,explanation:"Industrial safety is a shared responsibility of BOTH management and workers — not one-sided."},
+      {q:"Which of these reduces downtime and production losses?",options:["Safety audits","Industrial safety","Fire drills only","Chemical storage"],answer:1,explanation:"Industrial safety directly reduces downtime and production losses — one of its key importance points."},
+      {q:"Mechanical Safety code requires:",options:["Avoiding water near circuits","Using proper storage of chemicals","Keeping guards on machines and avoiding loose clothing","Knowing fire extinguisher location"],answer:2,explanation:"Mechanical Safety code: keep guards on machines and avoid loose clothing."},
+      {q:"What does 'emergency preparedness' in safety codes involve?",options:["Only knowing fire alarms","Knowing emergency exit, fire alarm, and first aid","Having insurance","Contacting police"],answer:1,explanation:"Emergency preparedness means knowing emergency exit, fire alarm, and first aid locations and procedures."},
+      {q:"Safety culture primarily benefits the workplace by:",options:["Increasing production targets","Reducing accidents, improving productivity, ensuring legal compliance","Reducing workforce","Increasing product prices"],answer:1,explanation:"Safety culture reduces accidents, improves productivity, and ensures compliance with occupational safety laws."},
+      {q:"Proper lifting techniques are part of which safety principle?",options:["Chemical Safety","Mechanical Safety","General Safety Code of Conduct","Fire Safety"],answer:2,explanation:"Proper lifting and handling of equipment using correct techniques is a general principle in the Safety Code of Conduct."},
+      {q:"Which characteristic applies to a safety-conscious person?",options:["Works without PPE for comfort","Reports unsafe acts immediately","Avoids safety drills","Follows shortcuts"],answer:1,explanation:"A safety-conscious person reports unsafe acts immediately — one of the key characteristics."},
+      {q:"Safety signs and instructions in the workplace contribute to:",options:["Decoration","Promoting safety consciousness","Slowing down production","Replacing training"],answer:1,explanation:"Clear safety signage in the workplace is a factor that promotes safety consciousness."}
+    ],
+    mistakes:["Confusing 'safety culture' with 'safety code' — culture is habitual behaviour; code is formal written rules.","Writing that the objective of industrial safety is to 'increase profits' — that is indirect, not a direct objective.","Forgetting that industrial safety is a SHARED responsibility between management AND workers.","Mixing up specific safety codes — e.g., attributing 'switching off before maintenance' to Mechanical instead of Electrical.","Thinking safety consciousness is only about following rules when watched — it must be self-driven and habitual."],
+    tricks:["Lecturers love asking 'Define industrial safety' — memorise: 'measures to reduce accidents, injuries and occupational diseases.'","Expect a list question: 'State 4 objectives/importance of industrial safety' — prepare at least 5 points.","The 'no-horse pledge' is a unique term — lecturers drop it in MCQs as a trick option to see if you actually read.","Know the difference between Safety Code (rules) vs Safety Culture (habitual practice) — exam favourite distinction.","Factors promoting safety consciousness vs characteristics of safety-conscious person — these two are often mixed in exams."],
+    mnemonic:"🧠 'PREVENT' = Prevent accidents, Reduce damage, Encourage productivity, Verify compliance, Enhance morale, Notify hazards, Train workers — The 7 core importance points of Industrial Safety."
+  },
+  {
+    id:2,title:"Workshop Safety Precautions",icon:"⚠️",color:"#F7C948",accent:"#FFD966",
+    questions:[
+      {q:"What are the THREE types of safety in the workshop?",options:["Machine, Job, Chemical","Personal, Machine, Job","Personal, Electrical, Fire","Chemical, Mechanical, Physical"],answer:1,explanation:"The 3 types of workshop safety are: Personal Safety, Machine Safety, and Job Safety."},
+      {q:"Personal safety rules protect:",options:["The workpiece","Machines and equipment","Your body while working","The workshop floor"],answer:2,explanation:"Personal safety rules protect your BODY while working in the workshop."},
+      {q:"At what current level does cardiac fibrillation occur?",options:["1–9 mA","10 mA","20–30 mA","50–100 mA"],answer:3,explanation:"At 50–100 mA, cardiac fibrillation occurs — the heart begins to beat irregularly."},
+      {q:"What is the effect of 10 mA on the human body?",options:["Tingling sensation","Muscle contraction — person stuck to conductor","Respiratory paralysis","Cardiac arrest"],answer:1,explanation:"At 10 mA, muscle contraction occurs and the person remains stuck to the live conductor."},
+      {q:"Which personal safety rule involves workshop footwear?",options:["Wear tight clothes","Never enter the workshop without safety shoes","Avoid rings and watches","Keep floor clean"],answer:1,explanation:"Never enter the workshop without safety shoes — a fundamental personal safety rule."},
+      {q:"Machine safety rules state you should NEVER:",options:["Check cutting tool security before starting","Leave a machine while it is running","Stop machine making unusual sounds","Report machine defects"],answer:1,explanation:"Machine safety: NEVER leave a machine when it is running."},
+      {q:"If someone contacts a live conductor, you should:",options:["Grab them immediately","Pour water on them","Disconnect power source or pull plug using a leather belt","Shout for help and wait"],answer:2,explanation:"Do NOT touch the person — disconnect power or pull plug with a leather belt (non-conductor)."},
+      {q:"Job safety rules include:",options:["Running in the workshop","Using metal strips to hold brass/aluminium workpieces","Leaving sharp tools on the floor","Ignoring fire extinguisher locations"],answer:1,explanation:"Using metal strips to hold brass/aluminium workpieces avoids gripping marks on finished surfaces — a job safety rule."},
+      {q:"At 500 mA, electric current causes:",options:["Tingling","Muscle contraction","Respiratory paralysis","Immediate cardiac arrest and death"],answer:3,explanation:"At 500 mA, immediate cardiac arrest results in death."},
+      {q:"Which is a machine safety rule?",options:["Wear goggles for flying matter","Keep floor free from oil/grease","Never operate a machine without proper instruction","Store inflammable materials away"],answer:2,explanation:"Never operate a machine unless you have been properly instructed — a machine safety rule."},
+      {q:"Goggles should be worn:",options:["Always, regardless of the task","Only during welding","Whenever there is danger of flying matter","Only when instructed by supervisor"],answer:2,explanation:"Wear goggles whenever there is danger of flying matter — not just for specific tasks."},
+      {q:"Handling chips with bare hands in the workshop is:",options:["Acceptable with thin gloves","Prohibited — use special brushes","Fine for small chips only","Required by safety rules"],answer:1,explanation:"Never handle chips or shavings with bare hands — use special brushes."},
+      {q:"What should you do if water spills onto electrical equipment?",options:["Continue working carefully","Wipe with a cloth","Shut off power at main switch and unplug","Use a hair dryer"],answer:2,explanation:"Shut off power at main switch or circuit breaker and unplug the equipment if water spills onto it."},
+      {q:"The one-hand rule in electrical work means:",options:["Using one glove only","Working with one hand, keeping other in pocket away from conductors","Connecting one wire at a time","Using only one tool"],answer:1,explanation:"Work with only one hand when possible — keeping the other at your side or in pocket, away from conductive material."},
+      {q:"Cause of electrical hazards include:",options:["Dry floors","Properly insulated wires","Bare wires, poor earthing, wet floors","Well-labelled chemical storage"],answer:2,explanation:"Electrical hazard causes include bare wires, poor earthing, return connections, and wet floors."},
+      {q:"What current causes respiratory paralysis?",options:["1–9 mA","10 mA","20–30 mA","50–100 mA"],answer:2,explanation:"20–30 mA causes muscle contraction that can lead to respiratory paralysis."},
+      {q:"Inflammable materials like kerosene in the workshop should be:",options:["Stored near machines for convenience","Stored away from the shop","Kept in open containers","Stored near electrical outlets"],answer:1,explanation:"Store inflammable materials like kerosene and turpentine AWAY from the shop."}
+    ],
+    mistakes:["Mixing up the THREE types — students write 'Electrical' instead of 'Job' as the third type.","Confusing current levels: putting cardiac fibrillation at 10mA instead of 50–100mA.","Stating that you should touch someone electrocuted to help — NEVER touch; use leather belt or disconnect power.","Confusing machine safety rules with personal safety rules in essay questions.","Forgetting that the one-hand rule is specifically an electrical safety precaution, not general workshop safety."],
+    tricks:["The current table (1mA to 500mA) is a guaranteed exam question — learn ALL five current levels and effects.","Lecturers ask 'What are the 3 types of safety?' — Personal, Machine, Job (in that order).","The 'leather belt' for rescuing electrocuted persons is a specific detail lecturers love testing.","Distinguish: Personal protects your body; Machine protects you while using machines; Job protects the workpiece.","Electrical safety precautions are often tested as fill-in-the-blank — know at least 6 specific precautions."],
+    mnemonic:"🧠 For current effects: 'Tickle, Stick, Stop breathing, Fibrillate, Die' = 1–9mA (tickle/tingle), 10mA (stick to conductor), 20–30mA (breathing stops), 50–100mA (heart fibrillates), 500mA (death)."
+  },
+  {
+    id:3,title:"Sources of Workplace Accidents",icon:"⚙️",color:"#E63946",accent:"#FF6B6B",
+    questions:[
+      {q:"How many main classifications of workplace accident sources are there?",options:["3","4","5","6"],answer:3,explanation:"There are 6 classifications: Mechanical, Electrical, Chemical, Physical, Ergonomic & Human Factors, Environmental & Organisational."},
+      {q:"Rotating shafts, gears and belts are examples of which accident source?",options:["Electrical sources","Chemical sources","Mechanical sources","Physical sources"],answer:2,explanation:"Moving machinery parts like rotating shafts, gears and belts are mechanical accident sources."},
+      {q:"Overloaded circuits and improper grounding are:",options:["Mechanical accident sources","Chemical accident sources","Electrical accident sources","Physical accident sources"],answer:2,explanation:"Overloaded circuits and improper grounding (earthing) are electrical accident sources."},
+      {q:"What is the 'greatest enemy of metals'?",options:["Heat","Water","Corrosion","Rust only"],answer:2,explanation:"Corrosion is described as the greatest enemy of metals — it is an aspect of rusting."},
+      {q:"Slips, trips, and falls are categorised under which accident source?",options:["Ergonomic factors","Physical sources","Environmental factors","Chemical sources"],answer:1,explanation:"Slips, trips, and falls due to wet floors and cluttered walkways are physical accident sources."},
+      {q:"Noise and vibration causing hearing damage is a:",options:["Mechanical source","Physical source","Chemical source","Ergonomic factor"],answer:1,explanation:"Noise and vibration causing hearing damage are classified as physical accident sources."},
+      {q:"Manual handling of heavy loads causing strains is:",options:["Physical source","Chemical source","Ergonomic & human factor","Environmental factor"],answer:2,explanation:"Manual handling of heavy loads causing strains and sprains is an ergonomic & human factor."},
+      {q:"Poor lighting causing accidents falls under:",options:["Physical sources","Ergonomic factors","Environmental & organisational factors","Chemical sources"],answer:2,explanation:"Poor lighting is classified under Environmental & Organisational factors."},
+      {q:"Prevention for mechanical accident sources includes:",options:["Ventilation and PPE","Guards/warning signs and regular maintenance","Proper labelling and storage","Anti-slip flooring"],answer:1,explanation:"Mechanical source prevention: guards/warning signs, regular maintenance, correct PPE."},
+      {q:"Corrosive chemicals and toxic solvents are examples of:",options:["Physical sources","Ergonomic factors","Chemical accident sources","Mechanical sources"],answer:2,explanation:"Corrosive chemicals (acids, alkalis) and toxic substances (solvents, gases) are chemical accident sources."},
+      {q:"Fatigue and stress reducing alertness are classified as:",options:["Environmental factors","Physical sources","Ergonomic & human factors","Mechanical sources"],answer:2,explanation:"Fatigue, stress, and inadequate training are ergonomic & human factors."},
+      {q:"Time pressure and production targets leading to errors are:",options:["Mechanical sources","Physical sources","Chemical sources","Environmental & organisational factors"],answer:3,explanation:"Time pressure and production targets causing rushing and errors are environmental & organisational factors."},
+      {q:"Prevention for chemical accident sources includes:",options:["Machine guards and regular maintenance","Proper storage, labelling, ventilation and PPE","Anti-slip flooring and barriers","Ergonomic workstation design"],answer:1,explanation:"Chemical source prevention: proper storage, labelling, ventilation, appropriate PPE and training."},
+      {q:"UV light, laser and X-ray exposure are classified as:",options:["Electrical sources","Chemical sources","Ergonomic factors","Physical sources"],answer:3,explanation:"Radiation exposure including UV light, laser and X-rays is a physical accident source."},
+      {q:"Lack of safety signage leading to unawareness of hazards is:",options:["Mechanical source","Environmental & organisational factor","Physical source","Ergonomic factor"],answer:1,explanation:"Lack of safety signage is an environmental & organisational factor."},
+      {q:"Job rotation is a preventive measure for which accident source?",options:["Mechanical sources","Chemical sources","Ergonomic & human factors","Electrical sources"],answer:2,explanation:"Job rotation is a preventive measure for ergonomic & human factors — reduces fatigue from repetitive tasks."},
+      {q:"Improper storage or labelling of chemicals is a cause under:",options:["Environmental factors","Physical sources","Chemical accident sources","Ergonomic factors"],answer:2,explanation:"Improper storage or labelling is a chemical accident source cause."}
+    ],
+    mistakes:["Listing only 4–5 classifications instead of all 6 — students always miss 'Environmental & Organisational Factors'.","Placing slips/trips/falls under 'ergonomic' instead of 'physical' sources.","Confusing 'fatigue and stress' as physical sources — they are ergonomic & human factors.","Missing specific preventive measures — students know the causes but forget to pair them with prevention.","Forgetting that noise/vibration is a PHYSICAL source, not mechanical (even though it comes from machines)."],
+    tricks:["Lecturers ask to 'classify accident sources' — always write all SIX classes, even if asked for examples.","Expect 'state causes and preventive measures for TWO accident source types' — prepare all 6 pairs.","The distinction between physical (noise, slips) and mechanical (machines, gears) sources often appears as MCQ.","Time pressure as an organisational factor is a trick — students pick 'mechanical' when asked what it belongs to.","Corrosion as the 'greatest enemy of metals' is a quoted phrase — expect a fill-in-the-blank on it."],
+    mnemonic:"🧠 'MECPE-E' = Mechanical, Electrical, Chemical, Physical, Ergonomic, Environmental — The 6 workplace accident source categories. Remember: 'My Electrical Circuit Powers Every Engine'."
+  },
+  {
+    id:4,title:"Accident Prevention & Control",icon:"🚨",color:"#2D6A4F",accent:"#52B788",
+    questions:[
+      {q:"Which is NOT a type of accident in the workplace?",options:["Slips, trips and falls","Chemical exposure","Overproduction","Electrical shocks and burns"],answer:2,explanation:"Overproduction is not an accident type. The types include slips/trips/falls, machinery contact, electrical shocks, fire, chemical exposure, and ergonomic injuries."},
+      {q:"Engineering controls as an accident prevention method involves:",options:["Safety training programmes","PPE distribution","Modifying machines and equipment to reduce hazards","Enforcing safety policies"],answer:2,explanation:"Engineering controls: modifying machines and equipment to reduce hazards, installing guards, interlocks and ventilation."},
+      {q:"Administrative controls include:",options:["Wearing helmets and gloves","Machine guards and safety interlocks","Enforcing safety policies and scheduling regular maintenance","Proper ventilation systems"],answer:2,explanation:"Administrative controls: enforce safety policies, schedule maintenance, job rotation, training programmes, and clear signage."},
+      {q:"PPE stands for:",options:["Protective Power Equipment","Personal Protective Equipment","Primary Prevention Equipment","Practical Professional Equipment"],answer:1,explanation:"PPE = Personal Protective Equipment — helmets, gloves, safety shoes, goggles, etc."},
+      {q:"Which is a principle of accident prevention?",options:["Ignore minor hazards","Recognition of hazards — observe and record unsafe conditions","Focus only on major accidents","Rely on insurance coverage"],answer:1,explanation:"Recognition of hazards is a key principle — observe and record unsafe conditions or acts and report them."},
+      {q:"Emergency preparedness as a control strategy includes:",options:["Monthly salary review","Emergency exit, evacuation plans, first aid, and fire drills","Production target setting","Machine speed calibration"],answer:1,explanation:"Emergency preparedness: emergency exits, evacuation plans, trained first aid personnel, fire drills and emergency response exercises."},
+      {q:"Safety audits involve:",options:["Financial checks","Periodic inspection of machines, tools and PPE","Sales performance review","Employee counselling"],answer:1,explanation:"Safety audits: periodic inspection of machines, tools, and PPE; identifying non-compliance with safety codes."},
+      {q:"Incident reporting and investigation aims to:",options:["Punish workers","Record accidents and investigate root causes to prevent recurrence","Increase insurance claims","Document for decoration"],answer:1,explanation:"Incident reporting: record all accidents and unsafe acts, investigate root causes, implement corrective measures promptly."},
+      {q:"Which principle involves identifying risks BEFORE accidents occur?",options:["Evaluation of risks","Control measures","Anticipation of hazards","Monitoring and feedback"],answer:2,explanation:"Anticipation of hazards means identifying potential risks BEFORE accidents occur."},
+      {q:"Respirators and masks are PPE for:",options:["Noisy areas","High temperature operations","Dust, fumes and chemicals","Falling objects"],answer:2,explanation:"Respirators and masks are worn as PPE for protection from dust, fumes and chemicals."},
+      {q:"Health and wellness programmes as a control strategy include:",options:["Machine upgrades","Regular medical checkups, ergonomic assessment, stress management","Production bonuses","Tool calibration"],answer:1,explanation:"Health and wellness programmes: regular medical checkups, ergonomic assessment, stress management and fatigue protection."},
+      {q:"Thermal protective clothing is PPE for:",options:["Chemical exposure","Electrical hazards","Noisy environments","High temperature operations"],answer:3,explanation:"Thermal protective clothing is used as PPE for high temperature operations."},
+      {q:"Safe work practices include:",options:["Taking shortcuts to save time","Keeping work area clean and clutter-free","Running machines at incorrect speeds","Handling chemicals without labels"],answer:1,explanation:"Safe work practices: avoid shortcuts, proper lifting, keep work area clean, maintain lighting and ventilation."},
+      {q:"Which principle involves assessing likelihood and severity of identified hazards?",options:["Anticipation of hazards","Recognition of hazards","Evaluation of risks","Control measures"],answer:2,explanation:"Evaluation of risks: assess the likelihood and severity of hazards after they've been recognised."},
+      {q:"Machine guards are an example of which control type?",options:["Administrative controls","PPE","Engineering controls","Safe work practices"],answer:2,explanation:"Machine guards for moving parts are engineering controls — physical modifications to the machine to reduce hazards."},
+      {q:"What is the purpose of monitoring and feedback in accident prevention?",options:["Reward workers financially","Continuously review safety measures and update procedures","Increase production speed","Document insurance claims"],answer:1,explanation:"Monitoring and feedback: continuously review safety measures and update procedures to maintain effectiveness."},
+      {q:"Job rotation as a preventive measure falls under which control type?",options:["Engineering controls","Administrative controls","PPE","Safe work practices"],answer:1,explanation:"Job rotation to limit exposure to hazardous tasks is an administrative control."}
+    ],
+    mistakes:["Confusing Engineering Controls (machine modifications) with Administrative Controls (policy/training) — very common mix-up.","Listing PPE items when asked about Engineering Controls, and vice versa.","Forgetting the four principles of accident prevention: Anticipation → Recognition → Evaluation → Control.","Omitting 'monitoring and feedback' as a fifth principle — students only list four.","Classifying job rotation under 'safe work practices' instead of 'administrative controls'."],
+    tricks:["Four accident prevention methods are guaranteed exam content — Engineering, Administrative, PPE, Safe Work Practices.","Lecturers love 'Give examples of engineering controls' — machine guards, safety interlocks, ventilation, fire protection.","The four principles (Anticipate, Recognise, Evaluate, Control) often appear as a sequencing or matching question.","Health and Wellness programmes is under accident CONTROL strategies, not prevention methods — students mix this up.","A question may ask for 'accident control strategies' separately from 'prevention methods' — know both lists."],
+    mnemonic:"🧠 Prevention methods: 'EAPS' = Engineering, Administrative, PPE, Safe practices. Principles order: 'AREC' = Anticipate, Recognise, Evaluate, Control. Control strategies: 'EISH' = Emergency prep, Investigation, Safety audit, Health wellness."
+  },
+  {
+    id:5,title:"Tools & Equipment in the Workshop",icon:"🔧",color:"#7B2FBE",accent:"#9D4EDD",
+    questions:[
+      {q:"Hand tools are defined as tools that:",options:["Are powered by electricity","Require machine operation","Are manually operated without electricity","Use compressed air"],answer:2,explanation:"Hand tools are manually operated and do not need machines or electricity."},
+      {q:"Which tool is called the 'father of all machines'?",options:["Milling machine","Drilling machine","Lathe machine","Grinding machine"],answer:2,explanation:"The Lathe machine is referred to as the 'father of all machines'."},
+      {q:"A Vernier caliper is classified as which type of tool?",options:["Hand tool","Cutting tool","Measuring and testing tool","Power tool"],answer:2,explanation:"Vernier caliper is a measuring and testing tool — used for accurate measurements of workpieces."},
+      {q:"PPE in the workshop stands for:",options:["Power Protection Equipment","Personal Protective Equipment","Professional Production Equipment","Primary Powered Equipment"],answer:1,explanation:"PPE = Personal Protective Equipment; safety tools in the workshop are generally called PPE."},
+      {q:"Which PPE protects the eyes?",options:["Helmet","Nose muffles","Face Shield / Goggles","Noise muffs"],answer:2,explanation:"Face Shield / Goggles protect the eyes from debris, chemicals, and flying particles."},
+      {q:"The gas (oxy-acetylene) mixture ratio is:",options:["1:1","1:2","2:1","3:1"],answer:2,explanation:"The oxy-acetylene mixture for gas welding is 2:1 (oxygen to acetylene). The ratio determines the flame type."},
+      {q:"A hacksaw is classified as which type of tool?",options:["Hand tool","Cutting and shaping tool","Measuring tool","Power tool"],answer:1,explanation:"A hacksaw is a cutting and shaping tool — used to cut, shape or remove material from a workpiece."},
+      {q:"Which emergency equipment would you use for a fire?",options:["First aid box","Fire extinguisher","Emergency exit","Thermometer"],answer:1,explanation:"A fire extinguisher is the appropriate emergency equipment for fire suppression."},
+      {q:"Noise muffs protect which part of the body?",options:["Eyes","Nose","Head","Ears"],answer:3,explanation:"Noise muffs protect the ears from hearing damage in noisy environments."},
+      {q:"A welding machine is classified as:",options:["A hand tool","A measuring tool","An electrical and power tool","A cutting tool"],answer:2,explanation:"A welding machine is an electrical and power tool — powered for faster, specialised operations."},
+      {q:"The popular type of spot resistance welding machine is:",options:["Arc welding","Gas welding","Spot resistance welding machine","Energy beam welding"],answer:2,explanation:"Spot resistance welding machine is identified as the popular type of resistance welding machine."},
+      {q:"Safety shoes/boots protect:",options:["Eyes","Ears","Hands","Legs/feet from sharp or harmful tools"],answer:3,explanation:"Boots protect the legs and feet from sharp or harmful tools and falling objects."},
+      {q:"What does a healthcare workshop primarily do?",options:["Manufacture pharmaceuticals","Fabricate, repair and maintain medical equipment","Train medical doctors","Store patient records"],answer:1,explanation:"A healthcare workshop is a facility where medical equipment are fabricated, repaired, and maintained."},
+      {q:"An electric drill is classified as:",options:["Hand tool","Measuring tool","Electrical and power tool","Cutting tool only"],answer:2,explanation:"An electric drill is an electrical and power tool — requiring electrical power for operation."},
+      {q:"A micrometer is used for:",options:["Cutting metal","Precise measurements","Welding joints","Grinding surfaces"],answer:1,explanation:"A micrometer is a measuring and testing tool used for precise measurement of dimensions."},
+      {q:"Coveralls and lab coats in the workshop protect:",options:["Ears","Eyes","The body generally","Only hands"],answer:2,explanation:"Protective wear including coveralls, jumpsuits, aprons, and lab coats protect the body generally."},
+      {q:"Which tools help to reduce equipment downtime?",options:["Only PPE","Only measuring tools","Workshop tools and equipment collectively","Emergency equipment only"],answer:2,explanation:"Workshop tools and equipment collectively help maintain equipment, repair damaged objects, and reduce downtime."}
+    ],
+    mistakes:["Calling the lathe 'the king of machines' instead of 'the father of all machines' — exact phrase matters.","Classifying hacksaw as a hand tool instead of a cutting and shaping tool.","Forgetting that PPE = Personal Protective Equipment and is also called 'safety tools'.","Confusing the oxy-acetylene ratio — it's 2:1 (oxygen to acetylene), not 1:1 or reversed.","Mixing up which PPE protects which body part — especially noise muffs (ears) vs face shield (eyes)."],
+    tricks:["'Father of all machines' = Lathe — this specific quote appears in virtually every exam.","Lecturers ask to 'classify workshop tools with examples' — know all FOUR categories with 2+ examples each.","The PPE table (item → body part → purpose) is a very common essay/table question.","Oxy-acetylene 2:1 ratio determining flame type is a specific detail tested in MCQ.","Importance of tools (repair, maintain, reduce downtime) — often asked as 'state the importance' in theory."],
+    mnemonic:"🧠 Tool categories: 'HMCEP' = Hand, Measuring, Cutting, Electrical/power, PPE. Father = Lathe (L comes first alphabetically among machines — king of the workshop). Oxy-Acetylene = '2 Oxygen, 1 Acetylene' = like having 2 helpers for 1 worker."
+  },
+  {
+    id:6,title:"Basic Materials & Their Applications",icon:"🧪",color:"#0077B6",accent:"#00B4D8",
+    questions:[
+      {q:"What does biocompatibility mean in materials science?",options:["The material resists water","The material can conduct electricity","The implant can live in the body and be compatible","The material is recyclable"],answer:2,explanation:"Biocompatibility (biocompactibility) means the implant material can live in the body and be compatible with biological systems."},
+      {q:"Stainless steel contains what percentage of Chromium?",options:["8%","12%","18%","25%"],answer:2,explanation:"Stainless steel is an alloy of steel containing 18% Chromium and 8% Nickel."},
+      {q:"Which material type CANNOT be recovered or recycled?",options:["Thermoplastics","Metals","Ceramics","Thermosets"],answer:3,explanation:"Thermosets (e.g., polyester, rubber, silicon) CANNOT be recovered or recycled — unlike thermoplastics."},
+      {q:"Hydroxyapatite and collagen are examples of:",options:["Composites","Ceramics","Biomaterials","Polymers"],answer:2,explanation:"Hydroxyapatite (CaCO₃, HPO₄) and collagen are biomaterials — engineered to interact with biological systems."},
+      {q:"When two or more metals combine, the result is called:",options:["Composite","Alloy","Ceramic","Polymer"],answer:1,explanation:"When 2 or more metals come together, the result is an alloy. One metal + any other material = composite."},
+      {q:"Which materials are produced by heating, melting, and cooling clay?",options:["Metals","Polymers","Ceramics","Composites"],answer:2,explanation:"Ceramics are produced by heating, melting and cooling. They are made from clay."},
+      {q:"What are the two major structural components of composites?",options:["Matrix and Fibre","Matrix and Reinforcements","Metal and Polymer","Alloy and Ceramic"],answer:1,explanation:"The two major structural components of composites are Matrix and Reinforcements."},
+      {q:"PET and PVC are examples of:",options:["Ceramics","Thermosets","Thermoplastics","Biomaterials"],answer:2,explanation:"PET and PVC are thermoplastics (along with polyethene and polyethylene) — they can be recovered and recycled."},
+      {q:"Silicon dioxide is used to produce:",options:["Surgical implants","Dental crowns","Glasswares and pipettes","Food containers"],answer:2,explanation:"Silicon dioxide (a ceramic) is used to produce glasswares and pipettes."},
+      {q:"Cardiac pacemakers and bone grafts are applications of:",options:["Composites","Polymers","Ceramics","Biomaterials"],answer:3,explanation:"Cardiac pacemakers, bone grafts, dental implants, and cochlear implants are applications of biomaterials."},
+      {q:"The four factors for choosing materials are:",options:["Cost, Colour, Weight, Strength","Performance, Durability, Cost, Safety/Biocompatibility","Strength, Hardness, Ductility, Conductivity","Supply, Demand, Weight, Colour"],answer:1,explanation:"The four material selection factors are: Performance, Durability, Cost, and Safety (Biocompatibility)."},
+      {q:"Copper is described as:",options:["Hard and brittle","Malleable, ductile, high tensile and compressive strength","Lightweight and corrosion-resistant","Low electrical conductivity"],answer:1,explanation:"Copper is malleable, ductile, and has high tensile and compressive strength — used in electrical wiring and plumbing."},
+      {q:"Aluminium oxide (Alumina) is an example of:",options:["Metal","Polymer","Ceramic","Composite"],answer:2,explanation:"Aluminium oxide (Alumina) is a ceramic material."},
+      {q:"Stainless steel is preferred in medical applications because:",options:["It is the cheapest metal","It is lightweight","It is easy to sterilise","It does not conduct electricity"],answer:2,explanation:"Stainless steel is easy to sterilise — making it ideal for surgical instruments and medical devices."},
+      {q:"Car bodies are an application of:",options:["Ceramics","Composites","Biomaterials","Pure metals"],answer:1,explanation:"Car bodies use composites — combining materials for desired strength and weight characteristics."},
+      {q:"Metals are formed by which processes?",options:["Heating, melting, cooling","Casting, forging or machining","Polymerisation","Bonding with fibres"],answer:1,explanation:"Metals are formed by casting, forging, or machining — distinct from ceramics (heating/cooling) or polymers."},
+      {q:"Packaging materials and sachet are applications of:",options:["Ceramics","Metals","Biomaterials","Polymers"],answer:3,explanation:"Polymers are used for packaging materials, sachets, denture-based materials, and drug counting plastics."}
+    ],
+    mistakes:["Confusing alloy (metals + metals) with composite (metal + any other material) — critical distinction.","Saying ceramics are 'ductile' — ceramics are HARD AND BRITTLE, unlike metals which are ductile.","Mixing thermoplastics (recyclable) with thermosets (not recyclable) — easy to confuse under exam pressure.","Forgetting the Stainless Steel formula: 18% Chromium + 8% Nickel — exact percentages are tested.","Classifying hydroxyapatite as a composite instead of a biomaterial."],
+    tricks:["The stainless steel composition (18% Cr, 8% Ni) appears regularly in MCQ — memorise both percentages.","The distinction between alloy and composite is a lecturer favourite: 'metal + metal = alloy; metal + anything else = composite'.","Biocompatibility definition is asked as a definition question — know the exact meaning.","Applications of each material class are tested — have 2–3 examples per class ready.","The four material selection factors (Performance, Durability, Cost, Safety) appear as a list question."],
+    mnemonic:"🧠 Material classes: 'MCPCB' = Metals, Ceramics, Polymers, Composites, Biomaterials. Remember: 'My Ceramics Pour Coffee Beautifully'. Stainless = '18-8' rule (18% Cr, 8% Ni). Thermo-PLASTIC = can be rePlasticised (recycled). Thermo-SET = SET forever (cannot recycle)."
+  },
+  {
+    id:7,title:"Carpentry Workshop",icon:"🪵",color:"#8B4513",accent:"#D2691E",
+    questions:[
+      {q:"A workshop is best defined as:",options:["An open construction site","A place where concepts are transformed into final products (fabrication)","A storage room for tools","A training classroom"],answer:1,explanation:"A workshop is a place where concepts are transformed into final products — essentially fabrication. It is organised, not an open place."},
+      {q:"What is the purpose of seasoning wood?",options:["To add colour","To add weight","To dry wood and remove water content","To make it flexible"],answer:2,explanation:"Seasoning removes water content from wood to make it aesthetic, lighter, and increase tensile strength."},
+      {q:"During seasoning of wood, what is removed?",options:["Wood defects","Wood colour","ONLY water content","Wood fibres"],answer:2,explanation:"During seasoning, ONLY water content is removed — defects associated with the wood are NOT removed."},
+      {q:"Which type of seasoning uses a chamber with heat applied?",options:["Air seasoning","Water seasoning","Chemical seasoning","Kiln/Heat seasoning"],answer:3,explanation:"Kiln/Heat seasoning: wood is put inside a chamber and heat is applied."},
+      {q:"After seasoning, wood is varnished to:",options:["Add colour","Increase weight","Protect it from moisture and external factors","Make it harder"],answer:2,explanation:"After seasoning, varnish is applied to protect the wood from moisture and other external factors."},
+      {q:"Hardwood is characterized by:",options:["Light weight and light colour","No annular rings","Annular rings, compact, thin, visible medullary rays","Not suitable for woodworking"],answer:2,explanation:"Hardwood has annular rings, is compact and thin, has visible medullary rays, and is strong along and across the fibre."},
+      {q:"Mahogany, Walnut and Iroko are examples of:",options:["Softwood","Plywood","Hardwood","Composite wood"],answer:2,explanation:"Mahogany, Walnut, Oak, Cherry, Iroko, and Cameroon are hardwood trees."},
+      {q:"What is Cameroon particularly known for in carpentry?",options:["Softwood supply","Hardwood — scarce and expensive","Plywood manufacturing","Chemical seasoning"],answer:1,explanation:"Cameroon is the major source of hardwood — it is very scarce and expensive."},
+      {q:"A try square is used to:",options:["Measure length","Measure squareness and parallelism of a surface","Cut curves","Drive screws"],answer:1,explanation:"A try square measures squareness and parallelism of a surface."},
+      {q:"Which saw cuts along the grain longitudinally?",options:["Cross cut/hand saw","Rip saw","Tenor saw","Hacksaw"],answer:1,explanation:"The rip saw cuts along the grain longitudinally, while the cross cut/hand saw cuts across transverse grains."},
+      {q:"A mallet differs from a hammer in that:",options:["Mallet is heavier","Mallet is used on screws to avoid deforming the teeth","Mallet is used for striking metal","Hammer cannot hit wood"],answer:1,explanation:"A mallet is NOT a striking tool but is used INSTEAD of a hammer on a screw to avoid deforming the screw teeth."},
+      {q:"A bench vice is a work holding tool that:",options:["Can accommodate any size of wood","Holds workpiece but cannot accommodate large workpieces","Cuts wood precisely","Measures wood dimensions"],answer:1,explanation:"A bench vice is essentially used for holding workpieces but cannot accommodate large workpieces — use a bar clamp for large pieces."},
+      {q:"Plywood is formed through:",options:["Chemical seasoning","Water treatment","Cold or hot pressing of veneers at perpendicular grain angles","Kiln heating only"],answer:2,explanation:"Plywood is formed through cold or hot pressing — veneers are pasted with grains at perpendicular angles to improve strength."},
+      {q:"The trammel is used to:",options:["Make small circles","Make long arcs on wooden surfaces","Measure squareness","Drive in screws"],answer:1,explanation:"The trammel is used to make long arcs on the surface of wood."},
+      {q:"A chisel in carpentry is used to:",options:["Measure dimensions","Chip off small portions of wood (hit with mallet)","Smooth surfaces","Bore large holes"],answer:1,explanation:"A chisel chips off small portions of wood — the head is hit with a mallet."},
+      {q:"An auger drill in carpentry is used to:",options:["Produce tiny holes","Smooth wood surfaces","Originate large holes (boring)","Cut along grain"],answer:2,explanation:"The auger drill is used to originate large holes — it is a boring tool for big holes."},
+      {q:"Which type of wood is formed by veneers pasted at perpendicular grain angles?",options:["Softwood","Hardwood","Plywood","Particleboard"],answer:2,explanation:"Plywood consists of veneers pasted with grains at perpendicular angles — improving strength in multiple directions."}
+    ],
+    mistakes:["Stating that seasoning removes 'defects' from wood — it ONLY removes water content; defects remain.","Confusing the rip saw (along grain) with cross-cut saw (across grain) — direction is the key distinction.","Calling the mallet a striking tool — it is specifically used to avoid deforming screw teeth, unlike a hammer.","Confusing 'gimlet' (tiny hole) with 'auger drill' (large/boring hole).","Forgetting that Cameroon is the major source of hardwood — students write mahogany tree as a source."],
+    tricks:["The statement 'ONLY water content is removed during seasoning' is a trick MCQ — defects are NOT removed.","Five types of seasoning are listed — lecturers ask 'enumerate the types' so prepare all five.","Hardwood vs softwood characteristics are a guaranteed comparison question in theory/essay.","Rip saw (longitudinal) vs Cross-cut saw (transverse) direction — classic exam distinction.","Mallet vs hammer — lecturers specifically ask why you use a mallet on screws instead of a hammer."],
+    mnemonic:"🧠 Seasoning types: 'AWECK' = Air, Water, Electrical, Chemical, Kiln. Wood types: 'SHP' = Softwood (light, weak), Hardwood (strong, rings), Plywood (layered). Seasoning purpose: 'ALS' = Aesthetic, Lighter, Stronger (tensile strength)."
+  },
+  {
+    id:8,title:"Metal Working",icon:"⚒️",color:"#3A0CA3",accent:"#7209B7",
+    questions:[
+      {q:"What is the classification of metals based on iron content?",options:["Hard and soft","Ferrous and non-ferrous","Heavy and light","Magnetic and non-magnetic"],answer:1,explanation:"Metals are classified as Ferrous (contains iron) and Non-ferrous (does not contain iron)."},
+      {q:"Galvanised iron is described as:",options:["Uncoated steel susceptible to corrosion","Soft steel coated with zinc; less expensive","Alloy with 18% chromium","Very bright silver appearance"],answer:1,explanation:"Galvanised Iron (G.I.) is soft steel coated with zinc — less expensive, used for outdoor constructions."},
+      {q:"Which instrument is used to check tolerance between two flat surfaces?",options:["Vernier caliper","Micrometer screw gauge","Feeler gauge","Steel rule"],answer:2,explanation:"The feeler gauge checks tolerance between two surfaces — it is flat in shape."},
+      {q:"Stainless steel pipe is mainly used for:",options:["Structural applications","Decoration","High-performance applications","Tanks and stands"],answer:1,explanation:"Stainless Steel Pipe (SS-Pipe) is used for decoration."},
+      {q:"Gauges in metalworking are described as:",options:["Precision measuring tools","Calibrated inspection tools for size and shapes in production","Cutting instruments","Marking devices"],answer:1,explanation:"Gauges are inspection tools — they are calibrated. We use them to GAUGE, not to measure. They are inspection tools for size and shapes."},
+      {q:"A scraper in metalworking is used to:",options:["Cut metal sheets","Remove surface irregularities like glue, paint or dirt","Mark out dimensions","File rough surfaces"],answer:1,explanation:"A scraper removes surface irregularities like glue, paint, or dirt from a surface."},
+      {q:"Which pipe type is used for tanks and stands?",options:["Carbon steel pipe","Stainless steel pipe","Alloy steel pipe","Galvanised steel pipe"],answer:3,explanation:"Galvanised steel pipe is used for tanks and stands — e.g., water tank stands."},
+      {q:"Snips in metalworking look like scissors and are used to:",options:["File metal surfaces","Mark out metal","Cut or notch metal sheets","Hold metal workpieces"],answer:2,explanation:"Snips look like scissors and are used to cut or notch metal — scissors used in cutting metals are called snips."},
+      {q:"A screw pitch gauge is used to:",options:["Measure wire size","Measure plate thickness","Measure pitch","Measure surface flatness"],answer:2,explanation:"The screw pitch gauge measures pitch (spacing between screw threads)."},
+      {q:"Which metal sheet has a 'very bright silver appearance'?",options:["Galvanised Iron","Black Iron","Tin Plate / Pure Iron","Aluminium Sheet"],answer:2,explanation:"Tin Plate / Pure Iron has a very bright silver appearance and is used for food containers."},
+      {q:"An Allen key is used with screws that have:",options:["Grooved heads","Star heads","Allen heads (for pressurising chambers)","Round heads"],answer:2,explanation:"Allen keys are used with Allen head screws — usually for pressurising chambers, typically self-locking."},
+      {q:"Copper is used in which applications?",options:["Medical implants","Electrical wiring and plumbing","Food containers","Outdoor construction"],answer:1,explanation:"Copper is malleable and ductile — used for electrical wiring and plumbing."},
+      {q:"A vernier caliper can measure:",options:["Only external dimensions","Only internal dimensions","Inside and outside dimensions accurately","Surface flatness only"],answer:2,explanation:"The vernier caliper measures both inside and outside dimensions accurately — it also serves as a depth gauge."},
+      {q:"Files in metalworking are classified by coarseness. The coarsest is:",options:["Dead smooth file","Smooth file","Bastard red","Rough file"],answer:3,explanation:"By coarseness order: Rough → Bastard red → Second cut → Smooth → Dead smooth. Rough file is coarsest."},
+      {q:"Black iron sheet is:",options:["Coated with zinc","Uncoated — susceptible to corrosion","Bright silver appearance","High corrosion resistance"],answer:1,explanation:"Black iron is an uncoated sheet of metal — susceptible to corrosion."},
+      {q:"Scribers and dividers are examples of which tool category in metalworking?",options:["Cutting tools","Fastening tools","Striking tools","Marking tools"],answer:3,explanation:"Scribers, dividers, Jenny caliper, scribing block, etc. are marking tools in metalworking."},
+      {q:"Metal encompasses which three things?",options:["Iron, Steel, Aluminium","Sheet metal, Pipe metal, Bar metals","Ferrous, Non-ferrous, Alloy","Cutting, Marking, Fastening"],answer:1,explanation:"Metal working encompasses three things: Sheet metal, Pipes metal, and Bars metals."}
+    ],
+    mistakes:["Saying gauges are 'measuring tools' — they are INSPECTION tools. We GAUGE, not measure with them.","Confusing galvanised iron (coated with zinc) with black iron (uncoated).","Stating feeler gauge measures 'length' — it specifically checks TOLERANCE between two flat surfaces.","Mixing up pipe applications: SS pipe = decoration; galvanised pipe = tanks and stands; CS pipe = structural.","Describing snips as 'a type of saw' — they are scissor-like cutting tools specifically for sheet metal."],
+    tricks:["The gauge vs measuring tool distinction is a trick question — lecturers specifically say 'gauges are NOT measuring tools'.","SS = 18% Chromium + 8% Nickel — this appears in both Module 6 and Module 8 questions.","File coarseness order (Rough → Bastard → Second cut → Smooth → Dead smooth) appears in MCQ.","Lecturers ask 'what are the three things metalworking encompasses?' — Sheet, Pipe, Bar metals.","Angular, linear, surface, and gauge instruments are four instrument categories — matching questions use this."],
+    mnemonic:"🧠 Metals classification: 'Fe-Non' = Ferrous (iron) vs Non-ferrous (no iron). Pipe uses: 'CS-Structure, SS-Style, AS-Advanced, GS-Guard tanks'. File coarseness: 'Rough Bears Sometimes Smell Dead' = Rough, Bastard, Second cut, Smooth, Dead smooth."
+  },
+  {
+    id:9,title:"Lathe Machine & Operations",icon:"🔩",color:"#D62828",accent:"#F77F00",
+    questions:[
+      {q:"The lathe machine is also called:",options:["Bench lathe","Center lather","Speed lathe","Engine lathe only"],answer:1,explanation:"The lathe machine is also called 'center lather' — it is a multipurpose machine for metals, plastics and wood."},
+      {q:"Which component of the lathe houses the spindle and controls speed?",options:["Tailstock","Carriage","Headstock","Chuck"],answer:2,explanation:"The Headstock houses the spindle that transmits power to the chuck; it is the speed controller of the spindle."},
+      {q:"A 3-jaw chuck vs 4-jaw chuck: what does the chuck do?",options:["Holds cutting tools","Controls machine speed","Firmly grips and holds the workpiece","Moves the carriage"],answer:2,explanation:"The chuck is a gripping object that firmly holds the workpiece — classified as 3-jaw or 4-jaw chuck."},
+      {q:"The tailstock of a lathe machine:",options:["Houses the motor","Supports the other end of the workpiece and holds drills","Holds the cutting tool","Controls carriage movement"],answer:1,explanation:"The tailstock supports the other end of the workpiece and holds tools like drills."},
+      {q:"What is the purpose of the chip tray?",options:["Holds cooling liquid","Holds the workpiece","Holds swarf, turnings and chips during machining","Controls tool direction"],answer:2,explanation:"The chip tray holds all the swarf (chips and turnings) produced during machining."},
+      {q:"Which lathe operation is specifically for reducing the diameter of a workpiece?",options:["Facing","Grooving","Turning","Boring"],answer:2,explanation:"Turning is mainly used to reduce the diameter of a workpiece."},
+      {q:"Facing as a lathe operation means:",options:["Creating grooves","Working at the end face — flattening the end surface","Creating screw threads","Cutting off the workpiece"],answer:1,explanation:"Facing works at the end of the workpiece — flattening the end surface."},
+      {q:"Knurling is used to:",options:["Reduce diameter","Create screw threads","Create a pattern to improve gripping ability","Cut off a piece"],answer:2,explanation:"Knurling creates a pattern on the material surface — usually aimed at improving gripping ability."},
+      {q:"A blind hole is:",options:["A hole that passes through completely","A hole that does not pass through — enters halfway","A hole with two different diameters","A funnel-shaped hole"],answer:1,explanation:"A blind hole does not pass through the workpiece — it enters halfway. Found in high pressure designs like engines."},
+      {q:"A counter sink is described as:",options:["A hole with two diameters","A hole passing through completely","Funnel-shaped — suitable for the head of a screw","A hole that doesn't pass through"],answer:2,explanation:"A counter sink is funnel-shaped — suitable for the screw head so it doesn't interfere with another surface."},
+      {q:"CNC lathe machine advantage is:",options:["Requires manual quality checks","Very low productivity","High productivity; computer programs and controls the machining","Cannot work with metals"],answer:2,explanation:"CNC (Computer Numerical Control) lathe: you program it, define material and quantity, the computer does the work. Productivity is very high with no need for manual quality checks."},
+      {q:"Taper turning means:",options:["Constant diameter along axis","Diameter progressively reduced along the axis","Irregular shape production","Cutting off the workpiece"],answer:1,explanation:"Taper turning: the workpiece has its diameter progressively reduced along the axis — e.g., a water bottle shape."},
+      {q:"What material must a tool bit (cutting tool) always be?",options:["Same hardness as the workpiece","Softer than the workpiece","Harder or tougher than the material being machined","Any hardness is acceptable"],answer:2,explanation:"The tool bit material must be harder or tougher than the material being machined — otherwise it will break."},
+      {q:"HSS stands for:",options:["Hot Steel Shield","High Speed Steel","Hardened Steel Set","Heavy Strength Steel"],answer:1,explanation:"HSS = High Speed Steel — used for tool bits; tipped with tungsten or carbide for effective machining."},
+      {q:"The coolant in lathe machining is used to:",options:["Lubricate the chuck","Lower the temperature at the cutting zone","Hold the workpiece","Control carriage speed"],answer:1,explanation:"The coolant lowers the temperature at the cutting zone during machining."},
+      {q:"Reaming as a lathe operation is:",options:["A roughing operation","A finishing operation to create smoother internal surfaces","Used to reduce diameter","Used to create grooves"],answer:1,explanation:"Reaming is a finishing operation used to create a smoother internal surface (more precise than drilling alone)."},
+      {q:"A counter bore (C-bore) hole has:",options:["One diameter through","A funnel shape","Two different diameters — bigger forms outer, smaller is inner","No passage through"],answer:2,explanation:"Counter Bore: visible from top and bottom; has 2 different diameters — bigger diameter forms the hole, smaller is inner."}
+    ],
+    mistakes:["Confusing boring with drilling — boring uses a single-pointed tool to enlarge an existing hole; drilling creates a new hole.","Describing the chuck as holding cutting tools — the chuck holds the WORKPIECE; the tool post holds cutting tools.","Saying the tailstock 'controls speed' — the headstock controls speed; tailstock supports the other end of the workpiece.","Confusing counter sink (funnel-shaped) with counter bore (two different diameters) — these are frequently mixed up.","Describing taper turning as 'constant diameter' — that is PARALLEL turning; taper = progressively reduced diameter."],
+    tricks:["Components of the lathe machine are frequently asked — prepare all 12+ components with their functions.","The four types of holes (Blind, Through, Counter Bore, Counter Sink) appear as a matching question.","Tool bit material must be HARDER than the workpiece — this principle appears as a theory question.","CNC lathe details are asked: 'program → define material → computer machines automatically → no quality check needed'.","Types of lathe operations (10+) are often asked as a list — Turning, Facing, Grooving, Knurling, Threading, Tapping, Drilling, Boring, Sanding, Reaming, Parting-off."],
+    mnemonic:"🧠 Lathe components: 'HEAD-CHUCK-TAIL-CAR-TOOL' = Headstock, Chuck, Tailstock, Carriage, Tool post (core five). Operations: 'Turn Facing Grooves, Knights Thread — Drill Bores, Sand Ream Parts'. Holes: 'B-T-CB-CS' = Blind, Through, Counter Bore, Counter Sink."
+  },
+  {
+    id:10,title:"Machine Shop & Metal Working Processes",icon:"🏭",color:"#1B4332",accent:"#40916C",
+    questions:[
+      {q:"The shaping process is characterized by which key feature?",options:["Rotary cutting action","Abrasive removal","Reciprocating (back and forth) motion of cutting tools","Pressure application with roller"],answer:2,explanation:"The shaping process key feature is reciprocating motion — the cutting tool moves linearly back and forth over the workpiece."},
+      {q:"Face milling is used for:",options:["Slots and contours","Flat surfaces","Cylindrical shapes","Hollow bowls"],answer:1,explanation:"Face milling is used for flat surfaces; peripheral milling is used for slots and contours."},
+      {q:"The key feature of milling is:",options:["Reciprocating motion","Abrasive action","Rotary cutting action","Pressure forming"],answer:2,explanation:"Milling key feature: rotary cutting action — the workpiece moves against a rotating cutter."},
+      {q:"Grinding operations use:",options:["Sharp cutting tools","Single-pointed boring bars","Abrasive wheels to remove material","Rollers and pressure"],answer:2,explanation:"Grinding uses abrasive wheels to remove material — producing smooth surface finishing and accurate dimensions."},
+      {q:"What follows reaming in machine shop processes?",options:["Reaming follows milling","Reaming is usually preceded by drilling","Reaming replaces boring","Reaming is a first-step operation"],answer:1,explanation:"Reaming is usually followed by drilling — it enlarges and finishes holes created by drilling."},
+      {q:"Metal spinning first requires:",options:["Drilling a hole","Rotating a metal disk on a ledge lathe","Applying abrasive wheels","Grinding the surface"],answer:1,explanation:"Metal spinning: first rotates a metal disk on a ledge lathe; used for shaping into hollow symmetric parts."},
+      {q:"Centreless grinding differs from surface/cylindrical grinding in that:",options:["It uses sharp cutting tools","The workpiece is not held between centres — it is supported differently","It produces flat surfaces","It is the same as surface grinding"],answer:1,explanation:"Centreless grinding is a type where the workpiece is not held between centres, allowing for different support methods."},
+      {q:"Metal spinning produces which type of shapes?",options:["Flat surfaces","Grooves and slots","Hollow symmetric parts like bowls and cylinders","Tapered rods"],answer:2,explanation:"Metal spinning produces hollow symmetric parts like bowls and cylinders — material formed by pressure with a roller."},
+      {q:"Machine shop work is a practical foundation for which fields?",options:["Medicine only","Mechanical engineering, biomedical, industrial, prosthetics etc.","Architecture only","Computer science"],answer:1,explanation:"Machine shop work is a practical foundation for mechanical engineering, manufacturing, biomedical, industrial, prosthetics and orthotics."},
+      {q:"Shaping machines are used for producing:",options:["Circular holes","Flat surfaces, grooves and slots","Hollow cylinders","Smooth internal surfaces"],answer:1,explanation:"Shaping process: used for flat surfaces, grooves, and slots using reciprocating cutting motion."},
+      {q:"Reaming provides:",options:["Rough surfaces","Accurate diameter and smooth finish for holes","Irregular shapes","Flat surface finish"],answer:1,explanation:"Reaming: provides accurate diameter and smooth finish — more precise than drilling alone."},
+      {q:"Peripheral milling is used for:",options:["Flat surfaces","Slots and contours","Hollow shapes","Threads"],answer:1,explanation:"Peripheral milling is used for slots and contours — distinct from face milling (flat surfaces)."},
+      {q:"Surface grinding produces:",options:["Cylindrical shapes","Smooth flat surface finishes","Hollow symmetric parts","Internal threads"],answer:1,explanation:"Surface grinding produces smooth flat surface finishes."},
+      {q:"Metal spinning uses what to shape material?",options:["Abrasive wheels","Cutting tools in reciprocation","A roller or tool with applied pressure","A spinning drill bit"],answer:2,explanation:"In metal spinning, material is formed by applying pressure with a roller or tools as the disk spins."},
+      {q:"What is the purpose of reaming in machine shop work?",options:["To create rough holes","To enlarge and finish holes to accurate diameter","To grind flat surfaces","To spin hollow shapes"],answer:1,explanation:"Reaming enlarges and finishes holes — providing accurate diameter and smooth finish."},
+      {q:"Cylindrical grinding is used for:",options:["Flat surfaces","Internal hole finishing","Cylindrical workpiece surface finishing","Slots and contours"],answer:2,explanation:"Cylindrical grinding is used to finish the surface of cylindrical workpieces."},
+      {q:"In shaping, the workpiece is positioned:",options:["Rotating against the cutter","On the bed while cutting tool moves linearly back and forth","Between abrasive wheels","On a spinning mandrel"],answer:1,explanation:"In shaping, the workpiece is on the machine bed while the cutting tool moves linearly (reciprocating) back and forth."}
+    ],
+    mistakes:["Confusing shaping (reciprocating) with milling (rotary) — the motion type is the key distinction.","Saying reaming comes BEFORE drilling — it is always AFTER drilling (drilling creates hole; reaming finishes it).","Confusing face milling (flat surfaces) with peripheral milling (slots and contours).","Describing metal spinning as a grinding process — it uses a lathe and pressure, not abrasive wheels.","Forgetting that centreless grinding is a TYPE of grinding, not a separate process."],
+    tricks:["The three types of grinding (Surface, Cylindrical, Centreless) appear as a 'types of grinding' question.","Shaping vs Milling motion: shaping = reciprocating (back/forth); milling = rotary — MCQ favourite.","The sequence 'drilling → reaming' is tested as a process sequence question.","Metal spinning is least commonly known — it tends to appear specifically to catch unprepared students.","Machine shop work being a 'practical foundation' for multiple engineering fields appears in theory questions."],
+    mnemonic:"🧠 Metal working processes: 'SMGR-MS' = Shaping, Milling, Grinding, Reaming, Metal Spinning. Motion types: 'Shape Reciprocates, Mills Rotates'. Grinding types: 'SCC' = Surface, Cylindrical, Centreless. Reaming: always AFTER drilling — 'Drill First, Ream to Refine'."
+  },
+  {
+    id:11,title:"Design of Jigs & Fixtures",icon:"📐",color:"#6A0572",accent:"#AB83A1",
+    questions:[
+      {q:"What is the definition of a JIG?",options:["Holds and supports the workpiece","Guides the cutting tools in drilling and reaming operations","A type of grinding machine","A marking tool"],answer:1,explanation:"Jigs guide the cutting tools in drilling, reaming, and related operations."},
+      {q:"What is the definition of a FIXTURE?",options:["Guides cutting tools","Holds and supports the workpiece securely during machining","A CNC programming tool","A measurement device"],answer:1,explanation:"Fixtures hold and support the workpiece securely during machining."},
+      {q:"Why are jigs and fixtures used? (Select the BEST answer)",options:["To replace PPE","To improve accuracy, reduce set-up time, enhance safety, allow mass production","To increase material cost","To replace CNC machines"],answer:1,explanation:"Jigs & fixtures: improve accuracy and repeatability, reduce set-up time, enhance safety, and allow mass production."},
+      {q:"A drill jig is used to:",options:["Hold workpieces during milling","Guide drills to exact location","Fix irregular workpieces for turning","Ensure precise orientation in grinding"],answer:1,explanation:"Drill jigs guide drills to exact locations — ensuring accurate drilling positions."},
+      {q:"Which type of fixture holds the workpiece during milling/drilling?",options:["Grinding fixture","Lathe fixture","Milling fixture","Template jig"],answer:2,explanation:"Milling fixture holds the workpiece during milling or drilling operations."},
+      {q:"A lathe fixture is specifically for:",options:["Grinding operations","Milling operations","Fixing irregular workpieces for turning operations","Guiding drills"],answer:2,explanation:"Lathe fixture fixes irregular workpieces for turning operations on the lathe."},
+      {q:"Principles of jig and fixture design require that they must:",options:["Be expensive and complex","Hold workpiece rigidly, allow easy loading, guide tools, minimise vibration, be economical","Require special programming","Work only with CNC machines"],answer:1,explanation:"Design principles: hold workpiece rigidly, allow easy loading/offloading, guide cutting tools accurately, minimise vibration, be economical and simple."},
+      {q:"Template jigs are used for:",options:["Guiding drills","Repetitive shaping or cutting operations","Fixing irregular workpieces","Milling operations only"],answer:1,explanation:"Template jigs are used for repetitive shaping/cutting operations."},
+      {q:"A fixture-type jig:",options:["Only guides tools","Only holds workpieces","Combines features of both jigs and fixtures","Is used only for grinding"],answer:2,explanation:"Fixture-type jigs combine features of both jigs and fixtures."},
+      {q:"Which benefit of jigs/fixtures relates to production volume?",options:["Improve accuracy","Reduce set-up time","Allow mass production","Enhance safety"],answer:2,explanation:"Allowing mass production is a key benefit of using jigs and fixtures — same setup, multiple identical parts."},
+      {q:"A grinding fixture ensures:",options:["Drill guidance","Workpiece loading speed","Precise orientation of workpiece during grinding","Thread creation"],answer:2,explanation:"Grinding fixture ensures precise orientation of the workpiece during grinding operations."},
+      {q:"The key difference between a jig and a fixture is:",options:["Jigs are more expensive","Jigs GUIDE tools; fixtures HOLD workpieces","Fixtures guide tools; jigs hold workpieces","There is no difference"],answer:1,explanation:"Jigs GUIDE the cutting tools; fixtures HOLD and support the workpiece — fundamental distinction."},
+      {q:"Minimising vibration during machining is a design principle for:",options:["Lathe machines only","PPE design","Jigs and fixtures design","Milling cutters"],answer:2,explanation:"Minimising vibration during machining is one of the design principles for jigs and fixtures."},
+      {q:"Which type of jig combines both guiding and holding functions?",options:["Drill jig","Template jig","Fixture-type jig","Milling fixture"],answer:2,explanation:"Fixture-type jigs combine features of both jigs (tool guiding) and fixtures (workpiece holding)."},
+      {q:"Reducing set-up time is a benefit of jigs and fixtures because:",options:["They are programmable","They ensure rapid and accurate positioning of workpieces without remeasuring","They replace CNC machines","They have memory functions"],answer:1,explanation:"Jigs and fixtures reduce set-up time by ensuring rapid and accurate positioning without the need to remeasure each time."},
+      {q:"In automation, fixtures are important for:",options:["Programming CNC machines","Accuracy, accountability, and safety during automated machining","Generating CAD drawings","Diagnostic scanning"],answer:1,explanation:"In automation, fixtures are important for accuracy, accountability, and safety during automated machining and assembling."},
+      {q:"Three types of jigs are:",options:["Milling, Grinding, Lathe","Drill, Template, Fixture-type","Surface, Cylindrical, Centreless","Fixed, Programmable, Flexible"],answer:1,explanation:"Three types of jigs: Drill jigs, Template jigs, and Fixture-type jigs."}
+    ],
+    mistakes:["Swapping jig and fixture definitions — jig GUIDES tools; fixture HOLDS workpiece. This is the most common error.","Listing only two types of jigs instead of three (Drill, Template, Fixture-type).","Listing only two types of fixtures instead of three (Milling, Grinding, Lathe).","Confusing 'fixture-type jig' with a regular fixture — fixture-type jig combines BOTH functions.","Forgetting that 'reducing set-up time' and 'mass production' are separate benefits, not the same thing."],
+    tricks:["The jig vs fixture distinction is a guaranteed exam question — 'Jig guides; Fixture holds'.","'State the types of jigs' and 'state the types of fixtures' are separate questions — prepare both lists.","Design principles of jigs/fixtures appear as 'enumerate principles of design' — prepare all 5 principles.","Benefits of jigs/fixtures (4 benefits) often appear as a list question in theory papers.","Lecturers ask 'distinguish between a jig and a fixture' in essay format — prepare a clear comparison."],
+    mnemonic:"🧠 'JIG GUIDES, FIXTURE FIXES' — the ultimate jig vs fixture rule. Jig types: 'DTF' = Drill, Template, Fixture-type. Fixture types: 'MGL' = Milling, Grinding, Lathe. Benefits: 'ARSE' = Accuracy, Reduce setup time, Safety, Enable mass production."
+  },
+  {
+    id:12,title:"Automation in Manufacturing",icon:"🤖",color:"#005F73",accent:"#0A9396",
+    questions:[
+      {q:"Automation in manufacturing is defined as:",options:["Manual production by skilled workers","Use of machines, control systems, and computers to perform production with minimal human intervention","CNC machine programming only","Robotic welding exclusively"],answer:1,explanation:"Automation: use of machines, control systems, and computers to perform production processes with minimal human intervention."},
+      {q:"Fixed automation is known for:",options:["Low volume, frequent changes","Medium volume production","High volume production; specific operations repeated","Low to medium volume with frequent changes"],answer:2,explanation:"Fixed automation: known for HIGH VOLUME production; performs specific operations repeatedly."},
+      {q:"Which type of automation can be reprogrammed for different tasks?",options:["Fixed automation","Programmable automation","Flexible automation","Manual automation"],answer:1,explanation:"Programmable automation: machines can be reprogrammed for different tasks — known for medium volume production. Example: CNC machines."},
+      {q:"Flexible automation handles:",options:["High volume only","Specific repeated operations","Low to medium volume with frequent product changes","Non-automated tasks"],answer:2,explanation:"Flexible automation: low to medium volume with frequent product changes — e.g., robot workstations handling multiple parts."},
+      {q:"CAD stands for:",options:["Computer Automated Drilling","Computer Aided Design","Computerised Assembly Division","Control and Diagnostic"],answer:1,explanation:"CAD = Computer Aided Design — software for designing components and assemblies in 2D and 3D."},
+      {q:"CAD integrates with what for automatic production?",options:["CNC only","PPE systems","CAM (Computer Aided Machinery)","Fixture-type jigs"],answer:2,explanation:"CAD integrates with CAM (Computer Aided Machinery) for automatic production."},
+      {q:"Visualisation in automation is used to:",options:["Train workers manually","Design and test before actual production using computer simulation","Replace physical workshops","Programme CNC machines only"],answer:1,explanation:"Visualisation uses computer simulation to design and test before actual production — identifying errors, interference, and bottlenecks."},
+      {q:"An example of fixed automation in an automobile plant is:",options:["Robot workstation handling multiple parts","CNC machine","Assembly line robot in car manufacturing","OBD II scanner"],answer:2,explanation:"Assembly line robots performing specific repeated tasks in car manufacturing are examples of fixed automation."},
+      {q:"Which diagnostic tool is used for electrical checks?",options:["Compression tester","OBD II scanner","Multimetre","Visual inspection"],answer:2,explanation:"A multimetre is used for electrical checks in automated diagnosis."},
+      {q:"OBD II scanner is used for:",options:["Electrical voltage testing","Engine compression testing","Modern vehicle automated diagnosis","Material hardness testing"],answer:2,explanation:"OBD II scanner is used for automated diagnosis of modern vehicles."},
+      {q:"An advantage of automation is:",options:["Increased human fatigue","Lower precision","High precision, uniform quality, faster production","Higher human error rates"],answer:2,explanation:"Automation advantages: high precision and uniform quality, reduced human fatigue and errors, faster production, enhanced safety."},
+      {q:"Robotic welding is an application of automation in:",options:["Healthcare workshops","Automobile industry","Food processing only","Construction management"],answer:1,explanation:"Robotic welding is an application of automation specifically in automobile works/manufacturing."},
+      {q:"Visualisation advantages include:",options:["Reduces design errors, faster prototyping, easy modification","Replaces all physical testing","Requires no computers","Increases production errors"],answer:0,explanation:"Visualisation advantages: reduces design errors, faster prototyping, easy modification, and visualisation of final products."},
+      {q:"Fixtures in automation are important for:",options:["Designing CAD models","Accuracy, accountability and safety during automated machining","Programming CNC machines","Visual inspection only"],answer:1,explanation:"In automation, fixtures ensure accuracy, accountability, and safety during automated machining and assembling."},
+      {q:"A compression tester in diagnostics is used to check:",options:["Electrical voltage","Fuel pressure","Engine health","Brake efficiency"],answer:2,explanation:"A compression tester checks engine health — measuring cylinder compression."},
+      {q:"Engine misfiring and abnormal noise are diagnostic areas for:",options:["Fuel system","Brakes","Engine","Cooling system"],answer:2,explanation:"Engine misfiring, abnormal noise, and oil leaks are diagnostic indicators for the engine component."},
+      {q:"The objective of automation that relates to worker safety is:",options:["Increase productivity","Reduce labour cost","Enhance safety in the workplace","Improve product aesthetics"],answer:2,explanation:"Enhancing safety in the workplace is a stated objective of automation — humans are removed from hazardous tasks."}
+    ],
+    mistakes:["Confusing Fixed (high volume, same task), Programmable (medium volume, reprogrammable), and Flexible (low-medium, frequent changes) automation types.","Stating CAD integrates with 'CNC machines directly' instead of CAM (Computer Aided Machinery).","Forgetting that visualisation 'identifies errors, interference and bottlenecks' — students write only 'design simulation'.","Mixing up OBD II scanner (modern vehicles) with compression tester (engine health) and multimetre (electrical).","Listing robotic welding under 'fixed automation' details but failing to provide the correct example for flexible automation."],
+    tricks:["Three types of automation with volume levels are a guaranteed table/comparison question.","CAD + CAM integration is specifically tested — 'CAD integrates with CAM for automatic production'.","Diagnostic tools list (multimetre, compression tester, OBD II, visual inspection) appears as a matching question.","Advantages of automation (4 advantages) are frequently asked as a theory list.","Applications in automobile works (robotic welding, painting, engine assembly, conveyor) are asked as examples."],
+    mnemonic:"🧠 Automation types: 'FPF' = Fixed (high volume), Programmable (medium, reprogrammable), Flexible (low-medium, frequent changes). Think: 'Factory Programmes Flexibly'. CAD → CAM = 'Design then Make'. Diagnostic tools: 'MOCI' = Multimetre (electrical), OBD II (modern cars), Compression tester (engine), Inspection (visual)."
+  },
+  {
+    id:13,title:"Electrical Wiring & Soldering",icon:"⚡",color:"#F4A261",accent:"#E76F51",
+    questions:[
+      {q:"Electricity is defined as:",options:["The movement of protons","The flow of electrons; energy caused by presence and movement of electric charge","Heat energy in a conductor","Magnetic field force"],answer:1,explanation:"Electricity is the flow of electrons; a form of energy caused by the presence and movement of electric charge."},
+      {q:"Ohm's Law states:",options:["V = P/I","I = V/R (current directly proportional to voltage, inversely to resistance)","R = V × I","P = V/R"],answer:1,explanation:"Ohm's Law: I = V/R — the rate of flow of current is directly proportional to voltage and inversely proportional to resistance."},
+      {q:"What are the five components of an electrical circuit?",options:["Battery, Wire, Switch, Lamp, Fuse","Power source, Load, Control devices, Conductors, Protective devices","Resistor, Capacitor, Inductor, Fuse, Switch","AC, DC, Voltage, Current, Resistance"],answer:1,explanation:"The five components: Power source/battery, Load, Control devices, Conductors, and Protective devices."},
+      {q:"AC stands for:",options:["Alternating Current","Ampere Circuit","Applied Current","Arc Connection"],answer:0,explanation:"AC = Alternating Current; DC = Direct Current. Both are types of electric current."},
+      {q:"In the resistor colour code, which colour represents the number 0?",options:["Brown","Red","Black","White"],answer:2,explanation:"In resistor colour code: Black = 0, Brown = 1, Red = 2, Orange = 3, etc."},
+      {q:"In single phase wiring, the Live wire is:",options:["Blue or Black","Yellow/Green","Red or Brown","White"],answer:2,explanation:"Single phase: Live = Red or Brown; Neutral = Blue or Black; Earth = Yellow/Green."},
+      {q:"In a 3-phase Star system, how many wires are used?",options:["2 wires","3 wires","4 wires","5 wires"],answer:2,explanation:"3-phase Star system uses 4 wires: Red, Yellow, Blue (phases) and Black (neutral)."},
+      {q:"What voltage does the 3-phase Star system operate at?",options:["220-240V at 50Hz","110V at 60Hz","415V at 50Hz","380V at 60Hz"],answer:2,explanation:"3-phase Star system: 415/50Hz voltage. Single phase is 220-240V at 50Hz."},
+      {q:"The fuse in an electrical circuit is described as:",options:["The strongest link","The weakest link — a safety device","A controlling device","A storage device"],answer:1,explanation:"The fuse is a safety device designed to be the weakest link in an electrical circuit — it blows to protect other components."},
+      {q:"An inductor in a circuit:",options:["Opposes current flow","Stores current","Pushes current to destination","Acts as a safety device"],answer:1,explanation:"An inductor stores current — distinct from a resistor (opposes current) or voltage (pushes current)."},
+      {q:"The Delta system (3-phase) uses:",options:["4 wires with neutral","3 wires without neutral","2 wires","5 wires"],answer:1,explanation:"3-phase Delta system: 3 wires without a fourth (neutral wire) — used for transmission."},
+      {q:"In the old 3-core wire system, which colour is Live?",options:["Brown","Blue","Red","Yellow/Green"],answer:2,explanation:"Old 3-core system: Red = Live; Blue = Neutral; Yellow/Green = Earth. New system: Brown = Live."},
+      {q:"What is the 1–5mm single core wire used for?",options:["Heavy industrial wiring","Light conduit wiring with a 5 ampere fuse","Three-phase motor connections","Earthing only"],answer:1,explanation:"1–5mm single core wire: used for light (conduit wiring) with a 5 ampere fuse."},
+      {q:"A relay in an electrical circuit can also function as:",options:["A fuse","A load","A conductor","A power source"],answer:0,explanation:"A relay can also serve as a fuse — it is a protective device in the circuit."},
+      {q:"Staircase wiring (one lamp by two switches) is an objective of which practical?",options:["Single phase motor connection","One lamp by one switch","One lamp controlled by two switches","DOL starter connection"],answer:2,explanation:"One of the electrical wiring objectives is to develop a circuit for staircase wiring — one lamp controlled by two switches."},
+      {q:"Resistor values are coded in:",options:["Volts (V)","Amperes (A)","Ohms (Ω)","Watts (W)"],answer:2,explanation:"Resistor values are coded in Ohms (Ω) — using the colour band coding scheme."},
+      {q:"Which colour represents the Earth wire in the new wiring system?",options:["Blue","Brown","Black","Yellow/Green"],answer:3,explanation:"In the new 3-core system: Earth = Yellow/Green (both old and new systems use same Earth colour)."}
+    ],
+    mistakes:["Writing Ohm's Law as V = IR instead of I = V/R — the formula is correct but remember the law states current proportionality.","Confusing old (Red/Yellow/Blue) and new (Brown/Black/Green) wire colour codes — especially mixing Live colours.","Stating the Delta system has 4 wires — Delta has 3 wires (NO neutral); Star has 4 wires (with neutral).","Forgetting the five components of an electrical circuit — students list only 3 or 4.","Confusing the inductor (stores current) with the capacitor or fuse — each device has a distinct function."],
+    tricks:["Wire colour coding table (old vs new, single phase vs 3-phase) is a very likely exam table question.","The 3-phase voltages: Star = 415V/50Hz; Single phase = 220-240V/50Hz — these appear as MCQ numbers.","Star (4 wires) vs Delta (3 wires, no neutral) is a classic comparison question.","Resistor colour code for numbers 0–9 appears in MCQ — at minimum memorise Black=0, Brown=1, Red=2.","The fuse as 'weakest link' is a key definition — expect a fill-in-the-blank or definition question."],
+    mnemonic:"🧠 Resistor colours: 'BB ROY of Great Britain Very Good Wife' = Black(0), Brown(1), Red(2), Orange(3), Yellow(4), Green(5), Blue(6), Violet(7), Grey(8), White(9). Wire colours new system: 'Brown is Live — like a LIVE wire looking BROWN from burns'. Star=4 wires; Delta=3 wires (triangle = 3 sides, no extra neutral)."
+  },
+  {
+    id:14,title:"Welding",icon:"🔥",color:"#9D0208",accent:"#E85D04",
+    questions:[
+      {q:"Welding is defined as:",options:["A process of cutting metals","A fabrication process to join materials by melting at the joining interface","A cold joining process","A chemical bonding process only"],answer:1,explanation:"Welding: a fabrication process used to join materials (usually metals/thermoplastics) — pieces melted at the joining interface with filler material added."},
+      {q:"What distinguishes welding from soldering and brazing?",options:["Welding uses electricity only","In welding, the workpiece is melted; in soldering/brazing, only filler material melts","Soldering joins stronger than welding","Brazing uses the same temperature as welding"],answer:1,explanation:"Welding melts the workpiece itself; soldering and brazing only melt a lower-melting-point filler material between workpieces without melting the workpiece."},
+      {q:"SMAW stands for:",options:["Single Metal Arc Weld","Shielded Metal Arc Welding","Solid Metal Arc Work","Steel Metal Assembly Welding"],answer:1,explanation:"SMAW = Shielded Metal Arc Welding — a common type of arc welding."},
+      {q:"Arc welding uses:",options:["Gas flame","Electrical resistance","Electric arc between electrode and base material","Laser beam"],answer:2,explanation:"Arc welding: a welding power supply creates and maintains an electric arc between an electrode and base material."},
+      {q:"A butt joint is used to:",options:["Join members at right angles","Lap one piece over another","Join 2 members aligned in the same plane","Join edges of parallel members"],answer:2,explanation:"Butt joint: joins 2 members aligned in the SAME PLANE."},
+      {q:"Which welded joint is used for members at RIGHT ANGLES to each other?",options:["Butt joint","Lap joint","Edge joint","Corner/Tee joint"],answer:3,explanation:"Corner and Tee joints are used to join 2 members located at right angles to each other."},
+      {q:"What is FLUX in welding?",options:["Filler material added to weld pool","A substance that cleans the base metal from oxides and impurities before welding","The electrode in arc welding","Welding rod material"],answer:1,explanation:"Flux: before welding, the base metal must be cleaned from impurities such as oxides — flux is the cleaning agent used."},
+      {q:"The LAP joint is described as:",options:["Joining edges of two members","Members aligned in same plane","Lapping one piece of metal over another — one of the strongest types","Members at right angles"],answer:2,explanation:"Lap joint: made by lapping one piece of metal over another — one of the strongest types of welded joints."},
+      {q:"Energy beam welding uses:",options:["Gas flame","Electrical arc","Laser or electron beam","Resistance heating"],answer:2,explanation:"Energy beam welding uses laser or electron beam as the energy source."},
+      {q:"A welding rod is:",options:["An electrode conducting current","Filler material that does NOT conduct electric current during welding","The same as an electrode","A flux-coated tool"],answer:1,explanation:"A welding rod is a form of filler material that does NOT conduct electric current during welding."},
+      {q:"GTAW stands for:",options:["Gas Tungsten Arc Welding","General Thermal Arc Work","Gas Thermal Assembly Welding","Guided Temperature Arc Welding"],answer:0,explanation:"GTAW = Gas Tungsten Arc Welding — also known as TIG (Tungsten Inert Gas) welding."},
+      {q:"Solid state welding involves:",options:["Melting of base metal","Gas flame joining","Joining WITHOUT melting","Electrical arc process"],answer:2,explanation:"Solid state welding: joining process that involves NO melting of the workpiece."},
+      {q:"An electrode in arc welding:",options:["Does not conduct current","Conducts current from the electrode holder to the arc","Is the same as a welding rod","Is used for cleaning surfaces"],answer:1,explanation:"Electrode: in electric arc welding, it conducts current from the electrode holder to the arc."},
+      {q:"An edge joint joins:",options:["Members at right angles","Members in the same plane","One piece lapped over another","The edge of 2 or more members lying in the same place"],answer:3,explanation:"Edge joint: joins the edge of 2 or more members lying in the same place (parallel arrangement)."},
+      {q:"Gas welding uses:",options:["Electric arc","Oxy-acetylene gas flame","Electron beam","Resistance heating"],answer:1,explanation:"Gas welding uses gas flame — specifically oxy-acetylene flame."},
+      {q:"GMAW stands for:",options:["Gas Metal Arc Welding","General Metal Assembly Work","Guided Metal Arc Welding","Gas Moulding Arc Work"],answer:0,explanation:"GMAW = Gas Metal Arc Welding — another common type of arc welding, also known as MIG welding."},
+      {q:"The filler material in welding is:",options:["The electrode that conducts current","Material added to fill the space/gap between two joined pieces","Flux that cleans the metal","The welding rod only"],answer:1,explanation:"Filler material: when welding 2 pieces, a space is left between them — filler material fills this space to form the weld."}
+    ],
+    mistakes:["Confusing welding rod (no current conduction) with electrode (conducts current) — critical distinction.","Saying soldering 'melts the workpiece' — soldering/brazing ONLY melts the filler, NOT the workpiece.","Mixing up butt joint (same plane) with corner/tee joint (right angles) — common in MCQ.","Forgetting that lap joint is 'one of the strongest types' — students often underestimate it.","Confusing flux (cleaning agent) with filler material (fills the gap) — two different welding terminologies."],
+    tricks:["SMAW, GMAW, GTAW acronyms are exam staples — know all three full names for arc welding types.","The distinction between welding rod vs electrode appears as both MCQ and definition question.","Five types of welded joints with descriptions are tested as a matching table question.","Welding vs Soldering vs Brazing — the key difference (whether workpiece melts) is a frequent comparison question.","Solid state welding as 'no melting involved' is a trick MCQ — students default to thinking all welding involves melting."],
+    mnemonic:"🧠 Arc welding types: 'SGG' = SMAW (Shielded), GMAW (Gas Metal/MIG), GTAW (Gas Tungsten/TIG). Welded joints: 'BCTLE' = Butt (same plane), Corner/Tee (right angles), Lap (overlap, strongest), Edge (edge-to-edge). Welding vs Soldering: 'Welding MELTS workpiece; Soldering MELTS only filler'. Flux = CLEANS; Filler = FILLS."
+  }
+];
+
+// State
+let currentScreen = 'home';
+let selectedModuleIdx = null;
+let currentQ = 0;
+let answers = [];
+let selected = null;
+let showFeedback = false;
+let activeTab = 'quiz';
+let quizQuestions = [];
+
+function showScreen(name) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById('screen-' + name).classList.add('active');
+  currentScreen = name;
+  window.scrollTo(0, 0);
+}
+
+function getGrade(s, total) {
+  var pct = (s / total) * 100;
+  if (pct >= 80) return {grade:'A', label:'DISTINCTION', color:'#00E5FF'};
+  if (pct >= 70) return {grade:'B', label:'CREDIT', color:'#69FF47'};
+  if (pct >= 60) return {grade:'C', label:'MERIT', color:'#FFD700'};
+  if (pct >= 50) return {grade:'D', label:'PASS', color:'#FF9800'};
+  return {grade:'F', label:'REVISE & RETRY', color:'#FF3D00'};
+}
+
+// Build home modules grid
+function buildHome() {
+  var grid = document.getElementById('modules-grid');
+  grid.innerHTML = '';
+  MODULES.forEach(function(m, i) {
+    var card = document.createElement('div');
+    card.className = 'mod-card';
+    card.style.border = '1px solid ' + m.color + '40';
+    card.style.animationDelay = (0.05 * i) + 's';
+    card.style.animation = 'floatUp 0.5s ' + (0.05 * i) + 's ease both';
+    card.innerHTML = '<div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(to right,'+m.color+','+m.accent+');border-radius:16px 16px 0 0;"></div>'
+      + '<div style="font-size:28px;margin-bottom:8px;">'+m.icon+'</div>'
+      + '<div style="font-family:\'Cinzel\',serif;font-size:10px;color:'+m.color+';letter-spacing:2px;margin-bottom:4px;">MODULE '+String(m.id).padStart(2,'0')+'</div>'
+      + '<div style="font-family:\'Crimson Text\',serif;font-size:15px;font-weight:600;color:#E8E8F0;line-height:1.3;margin-bottom:12px;">'+m.title+'</div>'
+      + '<div style="display:flex;gap:6px;flex-wrap:wrap;">'
+      + '<span style="background:'+m.color+'20;color:'+m.color+';font-size:10px;padding:2px 8px;border-radius:10px;font-family:\'Cinzel\',serif;">17 Qs</span>'
+      + '<span style="background:rgba(255,215,0,0.15);color:#FFD700;font-size:10px;padding:2px 8px;border-radius:10px;font-family:\'Cinzel\',serif;">Tricks ✦</span>'
+      + '</div>';
+    card.onclick = (function(idx) { return function() { openModuleDetail(idx); }; })(i);
+    grid.appendChild(card);
+  });
+}
+
+function openModuleDetail(idx) {
+  selectedModuleIdx = idx;
+  activeTab = 'quiz';
+  var m = MODULES[idx];
+
+  document.getElementById('mod-header').style.border = '1px solid ' + m.color + '50';
+  document.getElementById('mod-header-bar').style.background = 'linear-gradient(to right,' + m.color + ',' + m.accent + ')';
+  document.getElementById('mod-icon').textContent = m.icon;
+  document.getElementById('mod-num').style.color = m.color;
+  document.getElementById('mod-num').textContent = 'MODULE ' + String(m.id).padStart(2,'0');
+  document.getElementById('mod-title-detail').textContent = m.title;
+
+  var btn = document.getElementById('start-quiz-btn');
+  btn.style.background = 'linear-gradient(135deg,' + m.color + ',' + m.accent + ')';
+
+  renderDetailTabs();
+  renderDetailContent();
+  showScreen('moduleDetail');
+}
+
+function renderDetailTabs() {
+  var m = MODULES[selectedModuleIdx];
+  var tabs = [['quiz','❓ Questions'],['mistakes','⚠️ Mistakes'],['tricks','🎯 Tricks'],['mnemonic','🧠 Mnemonic']];
+  var wrap = document.getElementById('detail-tabs');
+  wrap.innerHTML = '';
+  tabs.forEach(function(t) {
+    var btn = document.createElement('button');
+    btn.className = 'tab-btn';
+    btn.textContent = t[1];
+    if (activeTab === t[0]) {
+      btn.style.background = 'linear-gradient(135deg,' + m.color + '80,' + m.accent + '60)';
+      btn.style.border = '1px solid ' + m.color;
+      btn.style.color = '#E8E8F0';
+    } else {
+      btn.style.background = '#1A1A26';
+      btn.style.border = '1px solid #2A2A3E';
+      btn.style.color = '#8888AA';
+    }
+    btn.onclick = (function(tab) { return function() { activeTab = tab; renderDetailTabs(); renderDetailContent(); }; })(t[0]);
+    wrap.appendChild(btn);
+  });
+}
+
+function renderDetailContent() {
+  var m = MODULES[selectedModuleIdx];
+  var wrap = document.getElementById('detail-tab-content');
+  wrap.innerHTML = '';
+  wrap.className = 'tab-content';
+
+  if (activeTab === 'quiz') {
+    m.questions.forEach(function(q, i) {
+      var div = document.createElement('div');
+      div.style.cssText = 'background:#1A1A26;border:1px solid #2A2A3E;border-radius:14px;padding:16px 18px;margin-bottom:10px;';
+      div.innerHTML = '<div style="font-family:\'Cinzel\',serif;font-size:10px;color:'+m.color+';letter-spacing:2px;margin-bottom:6px;">Q'+(i+1)+'</div>'
+        + '<div style="font-family:\'Crimson Text\',serif;font-size:15px;color:#E8E8F0;">'+q.q+'</div>';
+      wrap.appendChild(div);
+    });
+  } else if (activeTab === 'mistakes') {
+    var hdr = document.createElement('div');
+    hdr.style.cssText = 'font-family:\'Cinzel\',serif;font-size:11px;color:#FF6B6B;letter-spacing:2px;margin-bottom:14px;';
+    hdr.textContent = '⚠️ COMMON STUDENT MISTAKES — AVOID THESE IN EXAMS';
+    wrap.appendChild(hdr);
+    m.mistakes.forEach(function(text, i) {
+      var div = document.createElement('div');
+      div.className = 'mistakes-item';
+      div.style.cssText = 'background:#1A1A26;border:1px solid rgba(255,107,107,0.3);border-left:3px solid #FF6B6B;';
+      div.innerHTML = '<div style="font-family:\'Cinzel\',serif;font-size:18px;color:#FF6B6B;min-width:28px;">'+(i+1)+'</div>'
+        + '<div style="font-family:\'Crimson Text\',serif;font-size:15px;color:#E8E8F0;line-height:1.6;">'+text+'</div>';
+      wrap.appendChild(div);
+    });
+  } else if (activeTab === 'tricks') {
+    var hdr2 = document.createElement('div');
+    hdr2.style.cssText = 'font-family:\'Cinzel\',serif;font-size:11px;color:'+m.color+';letter-spacing:2px;margin-bottom:14px;';
+    hdr2.textContent = '🎯 LECTURER EXAM TRICKS — WHAT TO EXPECT';
+    wrap.appendChild(hdr2);
+    m.tricks.forEach(function(text, i) {
+      var div = document.createElement('div');
+      div.className = 'tricks-item';
+      div.style.cssText = 'background:#1A1A26;border:1px solid '+m.color+'30;border-left:3px solid '+m.color+';';
+      div.innerHTML = '<div style="font-family:\'Cinzel\',serif;font-size:18px;color:'+m.color+';min-width:28px;">'+(i+1)+'</div>'
+        + '<div style="font-family:\'Crimson Text\',serif;font-size:15px;color:#E8E8F0;line-height:1.6;">'+text+'</div>';
+      wrap.appendChild(div);
+    });
+  } else if (activeTab === 'mnemonic') {
+    var hdr3 = document.createElement('div');
+    hdr3.style.cssText = 'font-family:\'Cinzel\',serif;font-size:11px;color:#FFD700;letter-spacing:2px;margin-bottom:14px;';
+    hdr3.textContent = '🧠 MEMORY TRICK — NEVER FORGET AGAIN';
+    wrap.appendChild(hdr3);
+    var card = document.createElement('div');
+    card.className = 'mnemonic-card';
+    card.style.cssText = 'background:linear-gradient(135deg,#1A1A26,#12121A);border:1px solid rgba(255,215,0,0.4);';
+    card.innerHTML = '<div style="font-family:\'Crimson Text\',serif;font-size:16px;color:#E8E8F0;line-height:1.9;">'+m.mnemonic+'</div>';
+    wrap.appendChild(card);
+  }
+}
+
+function startQuiz() {
+  var m = MODULES[selectedModuleIdx];
+  quizQuestions = m.questions;
+  currentQ = 0;
+  answers = [];
+  selected = null;
+  showFeedback = false;
+
+  renderQuizQuestion();
+  showScreen('quiz');
+}
+
+function renderQuizQuestion() {
+  var m = MODULES[selectedModuleIdx];
+  var q = quizQuestions[currentQ];
+  var progress = (currentQ / quizQuestions.length) * 100;
+
+  document.getElementById('quiz-mod-label').style.color = m.color;
+  document.getElementById('quiz-mod-label').textContent = m.icon + ' ' + m.title;
+  document.getElementById('quiz-counter').innerHTML = '<span style="color:'+m.color+'">'+(currentQ+1)+'</span>/'+quizQuestions.length;
+  document.getElementById('progress-fill').style.width = progress + '%';
+  document.getElementById('progress-fill').style.background = 'linear-gradient(to right,'+m.color+','+m.accent+')';
+
+  document.getElementById('question-card').style.border = '1px solid ' + m.color + '40';
+  document.getElementById('q-card-bar').style.background = 'linear-gradient(to right,' + m.color + ',' + m.accent + ')';
+  document.getElementById('q-label').style.color = m.color;
+  document.getElementById('q-label').textContent = 'QUESTION ' + (currentQ+1) + ' OF ' + quizQuestions.length;
+  document.getElementById('q-text').textContent = q.q;
+
+  selected = null;
+  showFeedback = false;
+  document.getElementById('feedback-wrap').innerHTML = '';
+  document.getElementById('next-wrap').innerHTML = '';
+  renderOptions();
+}
+
+function renderOptions() {
+  var m = MODULES[selectedModuleIdx];
+  var q = quizQuestions[currentQ];
+  var wrap = document.getElementById('options-wrap');
+  wrap.innerHTML = '';
+
+  q.options.forEach(function(opt, i) {
+    var btn = document.createElement('button');
+    btn.className = 'opt-btn';
+
+    var bg = '#1A1A26', border = '1px solid #2A2A3E', color = '#E8E8F0', icon = '';
+    if (showFeedback) {
+      if (i === q.answer) { bg = '#00E5FF15'; border = '1px solid #00E5FF60'; color = '#00E5FF'; icon = '✓ '; }
+      else if (i === selected && i !== q.answer) { bg = '#FF3D0015'; border = '1px solid #FF3D0060'; color = '#FF3D00'; icon = '✗ '; }
+    } else if (i === selected) { bg = m.color + '25'; border = '1px solid ' + m.color; }
+
+    btn.style.background = bg;
+    btn.style.border = border;
+    btn.style.color = color;
+    if (showFeedback) btn.disabled = true;
+
+    var letterColor = showFeedback ? (i === q.answer ? '#00E5FF' : (i === selected ? '#FF3D00' : '#8888AA')) : m.color;
+    var letter = icon || (String.fromCharCode(65+i) + '.');
+    btn.innerHTML = '<span style="font-family:\'Cinzel\',serif;font-size:12px;color:'+letterColor+';min-width:22px;padding-top:2px;">'+letter+'</span>'
+      + '<span>'+opt+'</span>';
+
+    btn.onclick = (function(idx) { return function() { handleAnswer(idx); }; })(i);
+    wrap.appendChild(btn);
+  });
+}
+
+function handleAnswer(idx) {
+  if (showFeedback) return;
+  selected = idx;
+  showFeedback = true;
+  renderOptions();
+
+  var m = MODULES[selectedModuleIdx];
+  var q = quizQuestions[currentQ];
+  var isCorrect = idx === q.answer;
+
+  var fbWrap = document.getElementById('feedback-wrap');
+  fbWrap.innerHTML = '';
+  var fb = document.createElement('div');
+  fb.className = 'feedback-box';
+  fb.style.background = isCorrect ? '#00E5FF10' : '#FF3D0010';
+  fb.style.border = '1px solid ' + (isCorrect ? '#00E5FF40' : '#FF3D0040');
+  fb.innerHTML = '<div style="font-family:\'Cinzel\',serif;font-size:11px;color:'+(isCorrect?'#00E5FF':'#FF3D00')+';letter-spacing:2px;margin-bottom:8px;">'+(isCorrect?'✓ CORRECT':'✗ INCORRECT')+'</div>'
+    + '<div style="font-family:\'Crimson Text\',serif;font-size:14px;color:#E8E8F0;line-height:1.6;">'+q.explanation+'</div>';
+  fbWrap.appendChild(fb);
+
+  var nxtWrap = document.getElementById('next-wrap');
+  nxtWrap.innerHTML = '';
+  var nxtBtn = document.createElement('button');
+  nxtBtn.className = 'next-btn';
+  nxtBtn.style.background = 'linear-gradient(135deg,'+m.color+','+m.accent+')';
+  nxtBtn.style.color = '#000';
+  nxtBtn.textContent = currentQ + 1 < quizQuestions.length ? 'NEXT QUESTION →' : 'SEE RESULTS ✦';
+  nxtBtn.onclick = nextQuestion;
+  nxtWrap.appendChild(nxtBtn);
+}
+
+function nextQuestion() {
+  var newAnswers = answers.concat([selected]);
+  answers = newAnswers;
+  if (currentQ + 1 < quizQuestions.length) {
+    currentQ++;
+    renderQuizQuestion();
+  } else {
+    renderResults();
+    showScreen('results');
+  }
+}
+
+function renderResults() {
+  var m = MODULES[selectedModuleIdx];
+  var score = answers.filter(function(a, i) { return a === quizQuestions[i].answer; }).length;
+  var gradeInfo = getGrade(score, quizQuestions.length);
+  var pct = Math.round((score / quizQuestions.length) * 100);
+  var grade = gradeInfo.grade, label = gradeInfo.label, color = gradeInfo.color;
+
+  var msg = pct >= 80 ? 'Outstanding performance! You\'re exam-ready for this module.' : pct >= 60 ? 'Good effort. Review the questions you missed and retry.' : 'Keep pushing. Greatness is forged through revision.';
+
+  var gridHTML = '';
+  quizQuestions.forEach(function(q, i) {
+    var correct = answers[i] === q.answer;
+    gridHTML += '<div style="background:'+(correct?'#00E5FF20':'#FF3D0020')+';border:1px solid '+(correct?'#00E5FF60':'#FF3D0060')+';border-radius:8px;padding:8px 4px;text-align:center;">'
+      + '<div style="font-family:\'Cinzel\',serif;font-size:9px;color:#8888AA;margin-bottom:2px;">Q'+(i+1)+'</div>'
+      + '<div style="font-size:14px;">'+(correct?'✓':'✗')+'</div></div>';
+  });
+
+  var html = '<div style="font-family:\'Cinzel\',serif;font-size:11px;color:#8888AA;letter-spacing:3px;margin-bottom:20px;">MODULE '+String(m.id).padStart(2,'0')+' · '+m.title+'</div>'
+    + '<div style="display:inline-flex;flex-direction:column;align-items:center;background:'+color+'15;border:2px solid '+color+'60;border-radius:50%;width:130px;height:130px;justify-content:center;animation:bigBounce 0.7s ease both;margin-bottom:20px;">'
+    + '<div style="font-family:\'Cinzel\',serif;font-size:54px;font-weight:900;color:'+color+';line-height:1;">'+grade+'</div>'
+    + '<div style="font-family:\'Cinzel\',serif;font-size:9px;color:'+color+';letter-spacing:2px;">'+label+'</div></div>'
+    + '<div style="font-family:\'Cinzel\',serif;font-size:36px;font-weight:900;color:#E8E8F0;line-height:1;">'+score+'<span style="color:#8888AA;font-size:20px;">/'+quizQuestions.length+'</span></div>'
+    + '<div style="font-family:\'Cinzel\',serif;font-size:14px;color:'+color+';margin-bottom:6px;">'+pct+'% Correct</div>'
+    + '<div style="font-family:\'Crimson Text\',serif;font-size:16px;color:#8888AA;margin-bottom:30px;">'+msg+'</div>'
+    + '<div class="results-grid">'+gridHTML+'</div>'
+    + '<div class="results-actions">'
+    + '<button class="action-btn" onclick="renderReview();showScreen(\'review\')" style="background:linear-gradient(135deg,'+m.color+','+m.accent+');border:none;color:#000;border-radius:14px;padding:15px;font-family:\'Cinzel\',serif;font-size:13px;font-weight:700;letter-spacing:2px;">REVIEW ALL ANSWERS ✦</button>'
+    + '<button class="action-btn" onclick="startQuiz()" style="background:#1A1A26;border:1px solid '+m.color+'60;color:'+m.color+';border-radius:14px;padding:13px;font-family:\'Cinzel\',serif;font-size:12px;letter-spacing:2px;">↺ RETRY THIS MODULE</button>'
+    + '<button class="action-btn" onclick="showScreen(\'home\')" style="background:none;border:1px solid #2A2A3E;color:#8888AA;border-radius:14px;padding:13px;font-family:\'Cinzel\',serif;font-size:12px;letter-spacing:2px;">← ALL MODULES</button>'
+    + '</div>';
+
+  document.getElementById('results-content').innerHTML = html;
+}
+
+function renderReview() {
+  var m = MODULES[selectedModuleIdx];
+  document.getElementById('review-label').style.color = m.color;
+
+  var content = document.getElementById('review-content');
+  content.innerHTML = '';
+  quizQuestions.forEach(function(q, i) {
+    var correct = answers[i] === q.answer;
+    var userAns = answers[i];
+
+    var item = document.createElement('div');
+    item.className = 'review-item';
+    item.style.background = '#1A1A26';
+    item.style.border = '1px solid ' + (correct ? '#00E5FF30' : '#FF3D0030');
+    item.style.animation = 'floatUp 0.4s ' + (i * 0.05) + 's ease both';
+
+    var wrongHTML = '';
+    if (!correct) {
+      wrongHTML = '<div style="background:#FF3D0010;border:1px solid #FF3D0030;border-radius:10px;padding:8px 12px;margin-bottom:8px;">'
+        + '<span style="font-family:\'Cinzel\',serif;font-size:10px;color:#FF3D00;letter-spacing:1px;">YOUR ANSWER: </span>'
+        + '<span style="font-family:\'Crimson Text\',serif;font-size:14px;color:#FF6B6B;">'+(userAns !== null && userAns !== undefined ? q.options[userAns] : 'Not answered')+'</span></div>';
+    }
+
+    item.innerHTML = '<div style="position:absolute;left:0;top:0;bottom:0;width:3px;background:'+(correct?'#00E5FF':'#FF3D00')+';border-radius:16px 0 0 16px;"></div>'
+      + '<div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;padding-left:8px;">'
+      + '<div style="font-family:\'Cinzel\',serif;font-size:10px;color:#8888AA;letter-spacing:2px;">Q'+(i+1)+'</div>'
+      + '<div style="font-family:\'Cinzel\',serif;font-size:11px;color:'+(correct?'#00E5FF':'#FF3D00')+'">'+(correct?'✓ CORRECT':'✗ WRONG')+'</div></div>'
+      + '<div style="font-family:\'Crimson Text\',serif;font-size:15px;color:#E8E8F0;line-height:1.6;padding-left:8px;margin-bottom:12px;font-weight:600;">'+q.q+'</div>'
+      + wrongHTML
+      + '<div style="background:#00E5FF10;border:1px solid #00E5FF30;border-radius:10px;padding:8px 12px;margin-bottom:8px;">'
+      + '<span style="font-family:\'Cinzel\',serif;font-size:10px;color:#00E5FF;letter-spacing:1px;">CORRECT: </span>'
+      + '<span style="font-family:\'Crimson Text\',serif;font-size:14px;color:#00E5FF;">'+q.options[q.answer]+'</span></div>'
+      + '<div style="font-family:\'Crimson Text\',serif;font-size:13px;color:#8888AA;line-height:1.6;padding-left:8px;font-style:italic;">'+q.explanation+'</div>';
+    content.appendChild(item);
+  });
+
+  var actions = document.getElementById('review-actions');
+  actions.innerHTML = '<button class="action-btn" onclick="startQuiz()" style="flex:1;background:linear-gradient(135deg,'+m.color+','+m.accent+');border:none;color:#000;border-radius:14px;padding:14px;font-family:\'Cinzel\',serif;font-size:12px;font-weight:700;letter-spacing:2px;">↺ RETRY MODULE</button>'
+    + '<button class="action-btn" onclick="showScreen(\'home\')" style="flex:1;background:#1A1A26;border:1px solid #2A2A3E;color:#8888AA;border-radius:14px;padding:14px;font-family:\'Cinzel\',serif;font-size:12px;letter-spacing:2px;">ALL MODULES</button>';
+}
+
+// Init
+buildHome();
+</script>
+</body>
+</html>
